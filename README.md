@@ -8,8 +8,8 @@
 [![Audit](https://img.shields.io/badge/Audit-20%2F20%20Gates%20%C2%B7%20SHA--256%20Verified-6c3483?style=flat-square)](#quick-start-and-reproduction)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 
-> **Age- and Delay-Aware Multi-Robot Safety Control with Compound Route Reservations, Causal Clock Inversion, and Independent Actuator Braking for Wireless ROS 2 Fleets**  
-> Combines a formal paid-information minimax theory, compound conflict-throat + downstream-exit reservations, four-stamp `±30 s` causal clock-offset inversion, and a zero-allocation `10.5 KiB` C++17 route kernel verified over Unix datagrams, pinned embedded **lwIP IPv4/UDP**, and live gateway `SIGKILL` fail-stop tests.
+> **Collision- and Deadlock-Free Safety Control for Wireless Multi-Robot Fleets — Even When Packets Drop, Clocks Drift (`±30 s`), or the Gateway Crashes**  
+> Combines crossing-and-exit reservations (**80/80** safe crossings vs. **32/80** without), clock-offset-free safety envelopes, and self-braking robot leases inside a zero-allocation `10.5 KiB` C++17 kernel (`96.4 µs` P99 at 64 robots), verified over Unix datagrams, embedded **lwIP IPv4/UDP**, and live gateway `SIGKILL` fail-stop tests.
 
 [Headline Results](#headline-results-at-a-glance) · [Architecture](#system-architecture) · [Visual Highlights](#visual-highlights) · [Extended Benchmark](#extended-evaluation-and-cross-stack-benchmark) · [Native & Real-Carrier Evidence](#native-c17-real-carrier-and-formal-verification) · [Reproduce](#quick-start-and-reproduction) · [Repository Layout](#repository-layout)
 
@@ -32,11 +32,11 @@ Evaluated across **240 held-out 4-robot missions** (`3 scenes × 4 radio regimes
 
 ## Why Wireless Multi-Robot Safety Breaks
 
-Wireless fleet controllers in warehouses, factories, and narrow corridors face three coupled failure modes whenever links drop packets or delay telemetry:
+When warehouse or factory robots coordinate over wireless links, dropped packets and delayed telemetry trigger three classic failures:
 
-1. **Stale-state CBFs violate clearance or deadlock globally:** Naive Control Barrier Functions (`Vanilla-CBF+FIFO/EDF/MaxWeight-AoI`) assume fresh telemetry and suffer **5.4%–7.1% collisions** and **6.3%–9.6% clearance violations** on synchronous waypoint plants; conversely, `Static-WorstCase-CBF` inflates safety tubes uniformly and deadlocks **100% of fleets (0/240)**.
-2. **Throat-only admission gridlocks crossings:** Admitting robots into a shared conflict zone without reserving a clear downstream exit lets opposing streams wedge head-to-head—causing **48 terminal stalls in 80 matched crossings** even when every local brake certificate is intact.
-3. **Partial delivery & clock skew invalidate synchronous fleet assumptions:** Under real datagram loss and unsynchronized clocks, an actuator may retain an older lease while the gateway moves on, or lose the gateway entirely—requiring every admitted command to carry its own self-contained braking suffix and causal age bounds.
+1. **Stale positions cause either crashes or total gridlock:** Standard safety filters (`Vanilla-CBF`) assume fresh position updates and suffer **5.4%–7.1% collisions** and **6.3%–9.6% clearance breaches** when links lag. The naive fix—inflating every robot's safety bubble to worst-case size (`Static-WorstCase-CBF`)—freezes **100% of fleets in place (0/240)**.
+2. **Letting robots enter a crossing without reserving the exit wedges traffic head-to-head:** Even if every robot can brake safely, entering a shared intersection without checking that its downstream exit is clear causes **48 terminal stalls in 80 matched crossings**.
+3. **Robots cannot assume the network or gateway will always stay alive:** Under datagram loss, unsynchronized host clocks, or a sudden gateway crash, a robot might keep running an old command while the controller moves on—so every motion command must carry its own built-in braking plan and clock-safe age bounds.
 
 ---
 
@@ -52,12 +52,12 @@ flowchart LR
     A -.->|"Watchdog / Gateway SIGKILL"| E["Independent Trapezoidal Brake<br/>(Guaranteed Safe Rest)"]
 ```
 
-SafeAge-ROS2 couples four formally verified building blocks:
+SafeAge-ROS2 solves these three failures with four formally verified mechanisms:
 
-1. **Compound Conflict-Throat + Downstream-Exit Reservations:** The gateway reserves both a contested intersection throat and a verified clear downstream exit, retaining every potentially installed endpoint until **two fresh downstream confirmations** causally retire it ([Reservation proof](docs/RESERVATIONS.md)).
-2. **Causal Four-Stamp `±30 s` Clock Inversion & Directional Age Tubes:** Outward-rounded four-stamp handshakes eliminate synchronized-clock assumptions; realized-age directional reachable sets tighten safety tubes along the active velocity/acceleration cone rather than isotropic worst-case balls ([Proofs & Theorems](docs/THEORY_AND_PROOFS.md)).
-3. **Independent Source-Anchored Leases with Immutable Brake Suffixes:** Every positive drive command accepted by an actuator includes an absolute cutoff and a complete local trapezoidal braking tail, ensuring every moving robot stops safely even on dropped packets, stale replays, or sudden gateway crash (`SIGKILL`) ([Actuation contract](docs/ACTUATION.md)).
-4. **Paid-Information Minimax Bounds & Zero-Allocation C++17 Kernel:** Quantifies the sharp information-cost tradeoff ($R + L/(2r_\tau) \ge 1 - k/N$) under scarce refresh budgets and executes grant arbitration, directional reach, route admission, and scalar braking inside a stateless `10,512 B` C++17 library with **0 heap allocations** ([Native kernel details](docs/FINAL_KERNEL.md)).
+1. **Reserve Both the Crossing and the Exit ("Don't Block the Box"):** Before admitting a robot into a shared intersection, the gateway reserves both the conflict throat and a clear downstream exit, holding that lock until **two fresh downstream confirmations** prove the robot has cleared ([Reservation proof](docs/RESERVATIONS.md)).
+2. **Tight Directional Safety Envelopes Without Synchronized Clocks:** Four-timestamp exchanges bound message age even under **`±30 s` clock skew**, while directional velocity/acceleration cones keep safety tubes tight instead of bloating them into worst-case spheres ([Proofs & Theorems](docs/THEORY_AND_PROOFS.md)).
+3. **Self-Braking Motion Leases (Survives Drops & `SIGKILL`):** Every drive lease accepted by an actuator bundles an absolute expiry time and a complete local trapezoidal braking tail—so if packets vanish or the gateway is killed (`SIGKILL`), every moving robot brakes to a safe stop on its own ([Actuation contract](docs/ACTUATION.md)).
+4. **Sharp Refresh-Budget Theory & Zero-Allocation C++17 Core:** Proves the exact safety-vs-progress limit under scarce wireless updates ($R + L/(2r_\tau) \ge 1 - k/N$) and runs all route checks, arbitration, and braking inside a stateless `10,512 B` C++17 library with **0 B runtime heap** ([Native kernel details](docs/FINAL_KERNEL.md)).
 
 ---
 
