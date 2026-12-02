@@ -1,0 +1,423 @@
+{
+  "development_scene_choices": {
+    "bottleneck": "R0-F0-Critical",
+    "corridor": "Lead-10",
+    "crossing": "D-TailLead"
+  },
+  "digests": {
+    "development.csv": "08ea26607bee8b909404639e62aef027aa59b00c49fbebe90bd4fdf389347ac3",
+    "runs.csv": "a80720d5bdaeb4409a55c452d2d80b43ab181df89d6be533136b229758fa6be4",
+    "switch.csv": "7c81e432123848a4a87e8c2de0c95f5e22bd655b32460ed991a50d2cfa1f77af"
+  },
+  "evaluated": [
+    "R0-F0-FIFO",
+    "R0-F0-Critical",
+    "R0-F1-FIFO",
+    "R0-F1-Critical",
+    "R1-F0-FIFO",
+    "R1-F0-Critical",
+    "R1-F1-FIFO",
+    "R1-F1-Critical",
+    "B-Full",
+    "B-BlindCopy",
+    "Local-B-Full",
+    "Local-FIFO",
+    "D-TailLead",
+    "D-QueueTail",
+    "Lead-0",
+    "Lead-4",
+    "Lead-10",
+    "SafeAge-ROS2",
+    "SafeAge-NoConf",
+    "SafeAge-NoSched",
+    "Static-WorstCase-CBF",
+    "Vanilla-CBF+FIFO",
+    "Vanilla-CBF+EDF",
+    "Vanilla-CBF+MaxWeight-AoI",
+    "Oracle-ZeroDelay"
+  ],
+  "policy_parameters": {
+    "B-BlindCopy": {
+      "copy": "blind",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "B-Full": {
+      "copy": "selective",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "D-QueueTail": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": true
+    },
+    "D-TailLead": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": true
+    },
+    "Lead-0": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": 0,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "Lead-10": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": 10,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "Lead-4": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": 4,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "Local-B-Full": {
+      "copy": "selective",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": true,
+      "reserve": true,
+      "tail": false
+    },
+    "Local-FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "",
+      "local": true,
+      "reserve": true,
+      "tail": false
+    },
+    "Oracle-ZeroDelay": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "Oracle-ZeroDelay",
+      "local": true,
+      "reserve": false,
+      "tail": false
+    },
+    "R0-F0-Critical": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "R0-F0-FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "R0-F1-Critical": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "R0-F1-FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "R1-F0-Critical": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "R1-F0-FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "R1-F1-Critical": {
+      "copy": "off",
+      "critical": true,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "R1-F1-FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": true,
+      "lead": -1,
+      "legacy": "",
+      "local": false,
+      "reserve": true,
+      "tail": false
+    },
+    "SafeAge-NoConf": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "SafeAge-NoConf",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "SafeAge-NoSched": {
+      "copy": "off",
+      "critical": false,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "SafeAge-NoSched",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "SafeAge-ROS2": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "SafeAge-ROS2",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "Static-WorstCase-CBF": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "Static-WorstCase-CBF",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "Vanilla-CBF+EDF": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "Vanilla-CBF+EDF",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "Vanilla-CBF+FIFO": {
+      "copy": "off",
+      "critical": false,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "Vanilla-CBF+FIFO",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    },
+    "Vanilla-CBF+MaxWeight-AoI": {
+      "copy": "off",
+      "critical": true,
+      "forecast": false,
+      "lead": -1,
+      "legacy": "Vanilla-CBF+MaxWeight-AoI",
+      "local": false,
+      "reserve": false,
+      "tail": false
+    }
+  },
+  "protocol": {
+    "bootstrap_draws": 4096,
+    "bootstrap_seed": 41031,
+    "descriptive_risk_budgets": [
+      0,
+      0.01,
+      0.05,
+      0.15
+    ],
+    "development_seeds_for_controller": [
+      0,
+      19
+    ],
+    "development_seeds_for_scene_switch": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "estimand": "Uniform mean across 12 cells, independent paired seed bundles. Throughput is mean individual arrivals per elapsed minute. Safe completion requires all four arrivals within 24 s and no swept reserve breach. An episode-level lottery selects a fixed policy with probabilities independent of scene and tape.",
+    "full": "B-Full",
+    "held_out_seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "hull_inference": "Reoptimize comparator lottery in each paired bootstrap resample at full observed risk and fixed registered risk levels. Also give a one-sided 95% familywise distribution-free dominance test at 5% risk with a simultaneous optimistic comparator envelope and finalist safety upper bound. Report every sign, tie, infeasible draw and every scene-radio cell.",
+    "observations": "Simulator counterfactual radio tapes, not measured RF. The fully visible local sensitivity has separate sensing rights. Zero-delay and free-local-information arms are excluded from the telemetry-only mixture and are reported separately.",
+    "plant": {
+      "accel_cap_m_s2": 1.35,
+      "horizon_s": 24,
+      "hz": 25,
+      "radius_m": 0.16,
+      "robots": 4,
+      "speed_cap_m_s": 0.86,
+      "surface_reserve_m": 0.06
+    },
+    "primary_family": "Two outcomes (safe fleet completion and throughput) for each resource-matched comparator including the development-trained switch. Two-sided exact paired sign tests and pooled Holm correction. Percentile intervals resample complete seed bundles.",
+    "primary_population_risk_budget": 0.05,
+    "protocol": "Finalist B reservation experiment, v2",
+    "regimes": [
+      "light",
+      "bursty",
+      "outage",
+      "shifted-multipath"
+    ],
+    "scene_switch": "Dev-SceneSwitch",
+    "scenes": [
+      "crossing",
+      "corridor",
+      "bottleneck"
+    ],
+    "switch_rule": "Observe only the public scene at dispatch. Among registered, resource-matched alternatives, choose the one with the highest development mean throughput with empirical swept-violation risk at most 0.05 within that scene. Break ties by safe fleet completion, then policy name. If none is feasible, minimize risk first. Hold the selected policy for the entire mission.",
+    "throughput_bound_agents_min": 40
+  },
+  "sensitivity_only": [
+    "Local-B-Full",
+    "Local-FIFO",
+    "Oracle-ZeroDelay"
+  ],
+  "sources": {
+    "experiments/calibration.py": "7682280cb07b4a0595a0bca9ecc7a0e4829b70de9774a7fbe3d4752caa4bd562",
+    "experiments/d_lead.py": "8c3601adf7046899e4157066d44d36ac25f6b798939130b5ace808fcd98bdf04",
+    "experiments/evaluation.cpp": "36985982653df6d0373eddd61ba61c2cec5ecf13a2caecff21f15415350644ba",
+    "experiments/evaluation.py": "f271cd403dc2b0b0685ddd8765d1c7206ed3f1c28873b08d53e78b8b8e572eed",
+    "experiments/final_design.json": "748a0a15fe6c56177e7c5ca732a3be68fa3b998a64640e5c38857a630d1406ca",
+    "experiments/final_routes.py": "d16c096b54b61b367a72cf1cbe3eb1a6f378c919af7c1abe586c15844d9fd77c",
+    "experiments/final_score.cpp": "cbaf8860385c0b699b2851d3f4a53e1cfacdfa565ab9243af420213cfc80c5b6",
+    "experiments/final_score.py": "ac19c281b3f80a90810e07b2de8a9c9bcab9ccbd2cd8ad850318b90235b69bec",
+    "experiments/final_simulation.py": "ab2a7dbbd9c42fe31985caf841cae68d7e6e9a0999f55ed448840e95e1613747",
+    "experiments/navigation.py": "8cbba7eb68504169b83a02ae098d2197efd1167a1c1445795ef72015e3f91f68",
+    "experiments/simulation.py": "ac54eb40afdfc16113a4d56290633b167136a7486b0b50db8a978191f6800c9a",
+    "experiments/wireless.py": "53567318ab8da21efd7297228ff42b6b0b59463cd32c187331f8addd84586092",
+    "native/__init__.py": "5d25b660e548560e5d21cf58af9f6d38752bd4b1e30d1e8e2b88f8bdfa8c3ac4",
+    "native/build_identity.py": "4bd15f3b62cb8c448277ba6281b80ac6733d57dec808a2c183f5b55ee4885eb2",
+    "native/final_kernel.cpp": "179d1db63362c241889cfe19cd2bd67998ff113a820e6a101e9863866005e9be",
+    "native/final_kernel.h": "9b6fafd4643902257f40806fd1819ab45a351a1a44cf59b7637ff8e068a1a22c",
+    "native/final_kernel.py": "0f4d8c749cc79e97e4c89c213b369398ed97f81ee91ad1d9acfbb00b61ee08af",
+    "native/protocol.py": "fe0d5b579ca7cf38c8dc50484bc4df8e986bd5c33f946c636edc302a9dbf5665",
+    "native/reference.py": "b6da6a6aae25cae83d5b473680101d9b38d5e15c773d934927ea51759b514eaa",
+    "native/safeage.h": "7e9676ad7fe7a1d8a108ef35373d9f91efc1fecccf4f2a4c11eac9464e63d5d6",
+    "native/safeage.py": "14384358740fb1f7521db30d0c6ec692655f1e76a2f3dc3cc30a6776e0778440",
+    "native/safeage_core.cpp": "55db6ec80688fcd9974595e1c5255f334a0d7b3f2b3ebb0e7258dd612b57322a",
+    "native/safeage_core.hpp": "1378f25dbc972a63ccb5414029631ef84377ca3f156f434fdb8b5fcee72923dc",
+    "native/safeage_services.cpp": "a9a5555e954b22633112670282d83b3cdc330dc01c2eb216a5ffa5d734eb0669",
+    "native/safeage_services.h": "52e018f07a9d613429ed8fe6f74a878cbaa048112ed6f389c62aa8a43048c289",
+    "native/services.py": "0115487ffd7d7d86d4beae62e2bcacd8697fd3f3482845a7b28c113f99749b07",
+    "native/tracking.py": "ce083d2c98cf40cfa6975ee91bcddc3dbc2003d638417b0e6ae95e7c6a02ef72",
+    "scripts/build_native.py": "85c801fed520a07fbac190563bfa70f09ca3f5d7ddfcf3492e5e0d176f25c6ba",
+    "scripts/run_final_trials.py": "af7583726c2f7782fa8826211fc4aa95225b67ac920974811759f30ec1ae2457"
+  },
+  "telemetry_comparators": [
+    "R0-F0-FIFO",
+    "R0-F0-Critical",
+    "R0-F1-FIFO",
+    "R0-F1-Critical",
+    "R1-F0-FIFO",
+    "R1-F0-Critical",
+    "R1-F1-FIFO",
+    "R1-F1-Critical",
+    "B-BlindCopy",
+    "D-TailLead",
+    "D-QueueTail",
+    "Lead-0",
+    "Lead-4",
+    "Lead-10",
+    "SafeAge-ROS2",
+    "SafeAge-NoConf",
+    "SafeAge-NoSched",
+    "Static-WorstCase-CBF",
+    "Vanilla-CBF+FIFO",
+    "Vanilla-CBF+EDF",
+    "Vanilla-CBF+MaxWeight-AoI",
+    "Dev-SceneSwitch"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "individual_static_stack_frames": {
+    "model_check.su": [
+      "model_check.cpp:76:_Znwm\t16\tstatic",
+      "model_check.cpp:81:_ZdlPv\t0\tstatic",
+      "model_check.cpp:82:_ZdlPvm\t0\tstatic",
+      "model_check.cpp:84:main\t74192\tstatic",
+      "route_driver.hpp:44:_ZN3sab11RouteDriver9configureEPKdS2_j\t96\tstatic",
+      "route_driver.hpp:58:_ZN3sab11RouteDriver7permitsERKNS_5FrameEx\t48\tstatic",
+      "route_driver.hpp:69:_ZN3sab11RouteDriver4stepExPKNS_5FrameE\t48\tstatic",
+      "controller.hpp:94:_ZN3sab6Driver4stepEPKNS_5FrameEdRKNS_6LimitsE\t128\tstatic",
+      "protocol.hpp:114:_ZN3sab8Watchdog5applyERKNS_5FrameEx\t0\tstatic",
+      "protocol.hpp:122:_ZN3sab8Watchdog5replyERKNS_5FrameES1_xxRS1_\t48\tstatic",
+      "controller.hpp:46:_ZN3sab10Controller7receiveERKNS_5FrameExRS1_\t448\tstatic",
+      "protocol.hpp:25:_ZN3sab5validERKNS_5FrameE\t0\tstatic",
+      "protocol.hpp:54:_ZN3sab6encodeERKNS_5FrameE\t0\tstatic",
+      "protocol.hpp:66:_ZN3sab6decodeEPKhmRNS_5FrameE\t256\tstatic",
+      "stdexcept:140:_ZNSt16invalid_argumentC1B8ne190102EPKc\t16\tstatic",
+      "route_driver.hpp:25:_ZN3sab11RouteDriver7advanceEx\t32\tstatic",
+      "route_driver.hpp:20:_ZNK3sab11RouteDriver9grid_stopEv\t0\tstatic",
+      "controller.hpp:28:_ZN3sab10ControllerC2EmyNS_6LimitsExxx\t96\tstatic",
+      "protocol.hpp:85:_ZN3sab9age_upperExxxxxxxx\t112\tstatic",
+      "protocol.hpp:159:_ZN3sab13stopping_diskERKNS_5FrameExxRKNS_6LimitsERNS_4DiskE\t96\tstatic",
+      "protocol.hpp:178:_ZN3sab4fitsERKNS_4DiskERKNS_6LimitsE\t0\tstatic"
+    ],
+    "safeage_core.su": [
+      "safeage_core.cpp:161:sa_workspace_bytes\t0\tstatic",
+      "safeage_core.cpp:163:sa_filter\t2560\tstatic",
+      "safeage_core.cpp:52:_ZN12_GLOBAL__N_17prepareERK8sa_stateS2_ddd7sa_vec2RK9sa_configdR7sa_workRNS_4AgesE\t176\tstatic",
+      "safeage_core.cpp:187:_ZZ9sa_filterENK3$_0clE7sa_vec2S0_d\t48\tstatic",
+      "safeage_core.cpp:114:_ZN12_GLOBAL__N_114geometric_rowsERK7sa_workPS1_RKNS_7SupportES6_7sa_vec2S7_dRNS_7MarginsE\t16\tstatic",
+      "safeage_core.cpp:224:sa_schedule\t560\tstatic",
+      "safeage_core.cpp:249:sa_encode\t0\tstatic",
+      "safeage_core.cpp:263:sa_decode\t96\tstatic",
+      "safeage_core.cpp:151:_ZN12_GLOBAL__N_110get_doubleEPKhb\t0\tstatic"
+    ],
+    "final_kernel.su": [
+      "final_kernel.cpp:11:fb_grant\t0\tstatic",
+      "final_kernel.cpp:28:fb_token\t0\tstatic",
+      "final_kernel.cpp:38:fb_copy\t0\tstatic",
+      "final_kernel.cpp:47:fb_limit\t0\tstatic",
+      "final_kernel.cpp:51:fb_speed_step\t0\tstatic",
+      "final_kernel.cpp:64:fb_reachable\t0\tstatic",
+      "final_kernel.cpp:85:fb_progress_value\t0\tstatic",
+      "final_kernel.cpp:101:fb_safe_end\t0\tstatic",
+      "final_kernel.cpp:120:fb_authorize\t32\tstatic"
+    ]
+  }
+}

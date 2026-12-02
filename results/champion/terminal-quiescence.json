@@ -1,0 +1,118 @@
+{
+  "scope": "All incomplete episodes in the preregistered extended evaluation. Diagnostic extends any first joint rest that can resume within already-installed authority, without dispatch or mission credit.",
+  "incomplete_episodes": 705,
+  "changed_tail_episodes": 6,
+  "changed_clearance_episodes": 0,
+  "changed_safety_episodes": 0,
+  "changed_completion_episodes": 0,
+  "changes": [
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "733"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 3.0,
+          "quiescent": 31
+        },
+        "rest_s": {
+          "registered": 24.12,
+          "quiescent": 25.24
+        }
+      }
+    },
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "764"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 4.0,
+          "quiescent": 12
+        },
+        "rest_s": {
+          "registered": 24.16,
+          "quiescent": 24.48
+        }
+      }
+    },
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "771"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 17.0,
+          "quiescent": 19
+        },
+        "rest_s": {
+          "registered": 24.68,
+          "quiescent": 24.76
+        }
+      }
+    },
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "815"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 11.0,
+          "quiescent": 25
+        },
+        "rest_s": {
+          "registered": 24.44,
+          "quiescent": 25.0
+        }
+      }
+    },
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "826"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 2.0,
+          "quiescent": 18
+        },
+        "rest_s": {
+          "registered": 24.08,
+          "quiescent": 24.72
+        }
+      }
+    },
+    {
+      "key": {
+        "policy": "D-CommonPort",
+        "scene": "bottleneck",
+        "regime": "outage",
+        "seed": "829"
+      },
+      "changes": {
+        "tail_ticks": {
+          "registered": 9.0,
+          "quiescent": 21
+        },
+        "rest_s": {
+          "registered": 24.36,
+          "quiescent": 24.84
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "load_threads": 8,
+  "pinned_lwip_sha256": "28a30be50357485569f12d23d617665d55e3ecc5e22c877deb15f4a264722f15",
+  "profiles": {
+    "local-idle": {
+      "slots": 280,
+      "installs": 79,
+      "faults": {
+        "cut_slot": "61",
+        "restart_slot": "100",
+        "recovered_slot": "144",
+        "isolated_robot": "1",
+        "mixed_stop": "1",
+        "occupied_restart": "1",
+        "stale_fenced": "1",
+        "installs": "79",
+        "loss_ns": "5100221026028458",
+        "scored_to_ns": "5100222588287750"
+      },
+      "min_swept_clearance_m": 0.7298902962605273,
+      "min_swept_pair_clearance_m": 0.7298902962605273,
+      "slot_from_probe": {
+        "n": 280,
+        "p50_ns": 64583,
+        "p95_ns": 110292,
+        "p99_ns": 134333,
+        "p999_ns": 146916,
+        "max_ns": 146916,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "sample_to_install": {
+        "n": 79,
+        "p50_ns": 30834,
+        "p95_ns": 42833,
+        "p99_ns": 62916,
+        "p999_ns": 62916,
+        "max_ns": 62916,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "receive_to_admission": {
+        "n": 79,
+        "p50_ns": 458,
+        "p95_ns": 1458,
+        "p99_ns": 2042,
+        "p999_ns": 2042,
+        "max_ns": 2042,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "receive_to_install": {
+        "n": 79,
+        "p50_ns": 3709,
+        "p95_ns": 7167,
+        "p99_ns": 14125,
+        "p999_ns": 14125,
+        "max_ns": 14125,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "brake_from_lease_expiry": {
+        "n": 11,
+        "p50_ns": -767460099,
+        "p95_ns": -2000204,
+        "p99_ns": -2000204,
+        "p999_ns": -2000204,
+        "max_ns": -2000204,
+        "deadline_ns": 0,
+        "misses": 0
+      },
+      "wake_from_program_cut": {
+        "n": 11,
+        "p50_ns": 2061266,
+        "p95_ns": 5034891,
+        "p99_ns": 5034891,
+        "p999_ns": 5034891,
+        "max_ns": 5034891,
+        "deadline_ns": 2000000,
+        "misses": 6
+      },
+      "position_domain": "independent reconstruction of programmed host trajectories through rest",
+      "process_allocations": 0,
+      "committed_model_release": true,
+      "physical_release_qualified": false
+    },
+    "local-loaded": {
+      "slots": 280,
+      "installs": 78,
+      "faults": {
+        "cut_slot": "57",
+        "restart_slot": "96",
+        "recovered_slot": "138",
+        "isolated_robot": "1",
+        "mixed_stop": "1",
+        "occupied_restart": "1",
+        "stale_fenced": "1",
+        "installs": "78",
+        "loss_ns": "5100235183508333",
+        "scored_to_ns": "5100236747679583"
+      },
+      "min_swept_clearance_m": 0.7608551835404352,
+      "min_swept_pair_clearance_m": 0.8223638933781773,
+      "slot_from_probe": {
+        "n": 280,
+        "p50_ns": 56625,
+        "p95_ns": 95875,
+        "p99_ns": 1985125,
+        "p999_ns": 4885166,
+        "max_ns": 4885166,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "sample_to_install": {
+        "n": 78,
+        "p50_ns": 23500,
+        "p95_ns": 28875,
+        "p99_ns": 49584,
+        "p999_ns": 49584,
+        "max_ns": 49584,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "receive_to_admission": {
+        "n": 78,
+        "p50_ns": 583,
+        "p95_ns": 958,
+        "p99_ns": 1167,
+        "p999_ns": 1167,
+        "max_ns": 1167,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "receive_to_install": {
+        "n": 78,
+        "p50_ns": 2875,
+        "p95_ns": 4875,
+        "p99_ns": 6750,
+        "p999_ns": 6750,
+        "max_ns": 6750,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "brake_from_lease_expiry": {
+        "n": 11,
+        "p50_ns": -653251602,
+        "p95_ns": -2000204,
+        "p99_ns": -2000204,
+        "p999_ns": -2000204,
+        "max_ns": -2000204,
+        "deadline_ns": 0,
+        "misses": 0
+      },
+      "wake_from_program_cut": {
+        "n": 11,
+        "p50_ns": 3218591,
+        "p95_ns": 7189704,
+        "p99_ns": 7189704,
+        "p999_ns": 7189704,
+        "max_ns": 7189704,
+        "deadline_ns": 2000000,
+        "misses": 8
+      },
+      "position_domain": "independent reconstruction of programmed host trajectories through rest",
+      "process_allocations": 0,
+      "committed_model_release": true,
+      "physical_release_qualified": false
+    },
+    "lwip-idle": {
+      "slots": 280,
+      "installs": 76,
+      "faults": {
+        "cut_slot": "59",
+        "restart_slot": "98",
+        "recovered_slot": "144",
+        "isolated_robot": "3",
+        "mixed_stop": "1",
+        "occupied_restart": "1",
+        "stale_fenced": "1",
+        "installs": "76",
+        "loss_ns": "5100249436950291",
+        "scored_to_ns": "5100251003795458"
+      },
+      "min_swept_clearance_m": 0.7608551835404352,
+      "min_swept_pair_clearance_m": 0.8529342933885956,
+      "slot_from_probe": {
+        "n": 280,
+        "p50_ns": 27208,
+        "p95_ns": 51083,
+        "p99_ns": 63375,
+        "p999_ns": 99125,
+        "max_ns": 99125,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "sample_to_install": {
+        "n": 76,
+        "p50_ns": 17833,
+        "p95_ns": 25500,
+        "p99_ns": 32375,
+        "p999_ns": 32375,
+        "max_ns": 32375,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "receive_to_admission": {
+        "n": 76,
+        "p50_ns": 542,
+        "p95_ns": 1125,
+        "p99_ns": 4334,
+        "p999_ns": 4334,
+        "max_ns": 4334,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "receive_to_install": {
+        "n": 76,
+        "p50_ns": 3500,
+        "p95_ns": 5750,
+        "p99_ns": 8917,
+        "p999_ns": 8917,
+        "max_ns": 8917,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "brake_from_lease_expiry": {
+        "n": 9,
+        "p50_ns": -705564815,
+        "p95_ns": -2000204,
+        "p99_ns": -2000204,
+        "p999_ns": -2000204,
+        "max_ns": -2000204,
+        "deadline_ns": 0,
+        "misses": 0
+      },
+      "wake_from_program_cut": {
+        "n": 9,
+        "p50_ns": 2007171,
+        "p95_ns": 5056704,
+        "p99_ns": 5056704,
+        "p999_ns": 5056704,
+        "max_ns": 5056704,
+        "deadline_ns": 2000000,
+        "misses": 5
+      },
+      "position_domain": "independent reconstruction of programmed host trajectories through rest",
+      "process_allocations": 0,
+      "committed_model_release": true,
+      "physical_release_qualified": false
+    },
+    "lwip-loaded": {
+      "slots": 280,
+      "installs": 78,
+      "faults": {
+        "cut_slot": "57",
+        "restart_slot": "96",
+        "recovered_slot": "138",
+        "isolated_robot": "1",
+        "mixed_stop": "1",
+        "occupied_restart": "1",
+        "stale_fenced": "1",
+        "installs": "78",
+        "loss_ns": "5100263649673916",
+        "scored_to_ns": "5100265216694125"
+      },
+      "min_swept_clearance_m": 0.7608551835404352,
+      "min_swept_pair_clearance_m": 0.8280455429271666,
+      "slot_from_probe": {
+        "n": 280,
+        "p50_ns": 22000,
+        "p95_ns": 62042,
+        "p99_ns": 5375833,
+        "p999_ns": 7083209,
+        "max_ns": 7083209,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "sample_to_install": {
+        "n": 78,
+        "p50_ns": 13625,
+        "p95_ns": 19167,
+        "p99_ns": 77417,
+        "p999_ns": 77417,
+        "max_ns": 77417,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "receive_to_admission": {
+        "n": 78,
+        "p50_ns": 500,
+        "p95_ns": 1333,
+        "p99_ns": 1500,
+        "p999_ns": 1500,
+        "max_ns": 1500,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "receive_to_install": {
+        "n": 78,
+        "p50_ns": 2875,
+        "p95_ns": 4959,
+        "p99_ns": 17042,
+        "p999_ns": 17042,
+        "max_ns": 17042,
+        "deadline_ns": 1000000,
+        "misses": 0
+      },
+      "brake_from_lease_expiry": {
+        "n": 11,
+        "p50_ns": -724493016,
+        "p95_ns": -2000204,
+        "p99_ns": -2000204,
+        "p999_ns": -2000204,
+        "max_ns": -2000204,
+        "deadline_ns": 0,
+        "misses": 0
+      },
+      "wake_from_program_cut": {
+        "n": 11,
+        "p50_ns": 2881496,
+        "p95_ns": 10889766,
+        "p99_ns": 10889766,
+        "p999_ns": 10889766,
+        "max_ns": 10889766,
+        "deadline_ns": 2000000,
+        "misses": 7
+      },
+      "position_domain": "independent reconstruction of programmed host trajectories through rest",
+      "process_allocations": 0,
+      "committed_model_release": true,
+      "physical_release_qualified": false
+    }
+  },
+  "dense": {
+    "idle": {
+      "map_load_ns": 60973583,
+      "actuator_launch_ns": 648625,
+      "conflict_entries": 151360,
+      "map_bytes": 812872,
+      "gateway_bytes": 54328,
+      "per_actuator_bytes": 38016,
+      "peak_process_rss_bytes": 7864320,
+      "wake_ns": {
+        "n": 160,
+        "p50_ns": 5017250,
+        "p95_ns": 5034958,
+        "p99_ns": 5045209,
+        "p999_ns": 5046125,
+        "max_ns": 5046125,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "poll_ns": {
+        "n": 160,
+        "p50_ns": 4417,
+        "p95_ns": 8000,
+        "p99_ns": 12584,
+        "p999_ns": 20042,
+        "max_ns": 20042,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "report_ns": {
+        "n": 160,
+        "p50_ns": 7208,
+        "p95_ns": 26417,
+        "p99_ns": 33875,
+        "p999_ns": 53292,
+        "max_ns": 53292,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "decision_ns": {
+        "n": 160,
+        "p50_ns": 3291,
+        "p95_ns": 9666,
+        "p99_ns": 21167,
+        "p999_ns": 23584,
+        "max_ns": 23584,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "commit_ns": {
+        "n": 160,
+        "p50_ns": 20750,
+        "p95_ns": 36791,
+        "p99_ns": 44208,
+        "p999_ns": 45167,
+        "max_ns": 45167,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "scheduled_chain_ns": {
+        "n": 160,
+        "p50_ns": 5049042,
+        "p95_ns": 5090208,
+        "p99_ns": 5112875,
+        "p999_ns": 5115250,
+        "max_ns": 5115250,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "transactions": 160,
+      "issued": 160,
+      "allocator_calls": 0,
+      "requested_heap_bytes": 0,
+      "logical_saved_conflict_bytes": 151360,
+      "scope": "64 live timer objects and commissioned codec, route gateway and actuator callbacks in one process"
+    },
+    "loaded": {
+      "map_load_ns": 56228209,
+      "actuator_launch_ns": 626542,
+      "conflict_entries": 151360,
+      "map_bytes": 812872,
+      "gateway_bytes": 54328,
+      "per_actuator_bytes": 38016,
+      "peak_process_rss_bytes": 8126464,
+      "wake_ns": {
+        "n": 160,
+        "p50_ns": 4960916,
+        "p95_ns": 9111875,
+        "p99_ns": 13018292,
+        "p999_ns": 13305500,
+        "max_ns": 13305500,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "poll_ns": {
+        "n": 160,
+        "p50_ns": 3500,
+        "p95_ns": 5334,
+        "p99_ns": 25625,
+        "p999_ns": 28042,
+        "max_ns": 28042,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "report_ns": {
+        "n": 160,
+        "p50_ns": 3958,
+        "p95_ns": 7458,
+        "p99_ns": 14500,
+        "p999_ns": 67291,
+        "max_ns": 67291,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "decision_ns": {
+        "n": 160,
+        "p50_ns": 4583,
+        "p95_ns": 8250,
+        "p99_ns": 10042,
+        "p999_ns": 11334,
+        "max_ns": 11334,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "commit_ns": {
+        "n": 160,
+        "p50_ns": 18375,
+        "p95_ns": 260125,
+        "p99_ns": 7080875,
+        "p999_ns": 9423042,
+        "max_ns": 9423042,
+        "deadline_ns": null,
+        "misses": null
+      },
+      "scheduled_chain_ns": {
+        "n": 160,
+        "p50_ns": 5035875,
+        "p95_ns": 11098166,
+        "p99_ns": 13070375,
+        "p999_ns": 13390500,
+        "max_ns": 13390500,
+        "deadline_ns": 40000000,
+        "misses": 0
+      },
+      "transactions": 160,
+      "issued": 160,
+      "allocator_calls": 0,
+      "requested_heap_bytes": 0,
+      "logical_saved_conflict_bytes": 151360,
+      "scope": "64 live timer objects and commissioned codec, route gateway and actuator callbacks in one process"
+    }
+  },
+  "full_physical_release_qualified": false,
+  "commissioned_map_sha256": "e6a0566720993821448dec874783ad453806588e75fa009f7e692dfde66e7b99",
+  "host_ipv4_udp": {
+    "status": "permission_denied",
+    "reason": "bind(127.0.0.1): Operation not permitted"
+  },
+  "sigkill": {
+    "independent_host_actuators_moving": 4,
+    "at_rest": 4,
+    "gateway_sigkill": true
+  },
+  "timing_budget": {
+    "source_cut_lead_ns": 2000204,
+    "budget_ns": 2000000,
+    "host_rta_example_ns": 1460000,
+    "rta_example_inputs": "illustrative, no host/platform WCET or motor input claimed"
+  }
+}

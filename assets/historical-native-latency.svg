@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="870" height="398" preserveAspectRatio="xMinYMin meet" viewBox="0 0 870 398" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Historical synchronous controller · native latency</title>
+	<desc>Primary run, 2,000 steps per size. Concurrent-load run, 1,000. Both measure the native step before transport.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="870" height="398"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-398)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="870" height="398" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="363" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,726) scale(1,-1)">Historical synchronous controller · native latency</text>
+			<text x="24" y="337" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,674) scale(1,-1)">Primary run, 2,000 steps per size. Concurrent-load run, 1,000. Both measure the native step before transport.</text>
+			<path d="M 78,84 L 802,84 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="59.328" y="80.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,160) scale(1,-1)">1</text>
+			<path d="M 78,124 L 802,124 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="52.656" y="120.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,240) scale(1,-1)">10</text>
+			<path d="M 78,164 L 802,164 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="45.984" y="160.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,320) scale(1,-1)">100</text>
+			<path d="M 78,204 L 802,204 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 1.1; stroke-dasharray: 4, 3;"/>
+			<text x="35.976" y="200.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,400) scale(1,-1)">1,000</text>
+			<path d="M 78,244 L 802,244 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="29.303999999999995" y="240.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,480) scale(1,-1)">10,000</text>
+			<path d="M 78,284 L 802,284 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="22.632000000000005" y="280.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,560) scale(1,-1)">100,000</text>
+			<text x="25" y="304" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,608) scale(1,-1)">Latency (µs)</text>
+			<polyline points="78 91.52337, 259 107.3416, 440 124.8476, 621 145.0877, 802 166.6407" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2.7; fill: None; fill-rule: evenodd;"/>
+			<path d="M 78,91.523375 L 78,93.721522 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 74,93.721522 L 82,93.721522 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="75.0" y="90.29951465411943" width="6.0" height="6.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<circle cx="78.0" cy="91.5233749485975" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="74.386" y="59" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,118) scale(1,-1)">4</text>
+			<path d="M 259,107.341553 L 259,161.655488 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 255,161.655488 L 263,161.655488 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="256.0" y="124.40591248507616" width="6.0" height="6.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<circle cx="259.0" cy="107.34155277017408" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="255.386" y="59" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,118) scale(1,-1)">8</text>
+			<path d="M 440,124.847572 L 440,170.484646 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 436,170.484646 L 444,170.484646 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="437.0" y="122.85200078611877" width="6.0" height="6.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<circle cx="440.0" cy="124.84757196279753" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="432.772" y="59" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,118) scale(1,-1)">16</text>
+			<path d="M 621,145.087661 L 621,153.025686 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 617,153.025686 L 625,153.025686 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="618.0" y="142.76272177401103" width="6.0" height="6.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<circle cx="621.0" cy="145.08766076348402" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="613.772" y="59" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,118) scale(1,-1)">32</text>
+			<path d="M 802,166.640656 L 802,182.380705 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 798,182.380705 L 806,182.380705 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="799.0" y="166.69983345863318" width="6.0" height="6.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<circle cx="802.0" cy="166.64065614283237" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="794.772" y="59" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,118) scale(1,-1)">64</text>
+			<text x="358.681" y="24" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,48) scale(1,-1)">Robots in one control step</text>
+			<circle cx="78.0" cy="112.24822167527884" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,24%,44%); fill-rule: evenodd;"/>
+			<path d="M 78,112.248222 L 259,155.507768 Z" style="stroke: rgb(51%,24%,44%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<circle cx="259.0" cy="155.50776831949452" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,24%,44%); fill-rule: evenodd;"/>
+			<path d="M 259,155.507768 L 440,175.384718 Z" style="stroke: rgb(51%,24%,44%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<circle cx="440.0" cy="175.38471790924672" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,24%,44%); fill-rule: evenodd;"/>
+			<path d="M 440,175.384718 L 621,183.269684 Z" style="stroke: rgb(51%,24%,44%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<circle cx="621.0" cy="183.26968352382642" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,24%,44%); fill-rule: evenodd;"/>
+			<path d="M 621,183.269684 L 802,250.98894 Z" style="stroke: rgb(51%,24%,44%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<circle cx="802.0" cy="250.98894047944515" r="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(51%,24%,44%); fill-rule: evenodd;"/>
+			<circle cx="178" cy="308" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="190" y="304" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,608) scale(1,-1)">Median</text>
+			<rect x="270" y="305" width="6" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="284" y="304" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,608) scale(1,-1)">p99</text>
+			<path d="M 333,308 L 347,308 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="356" y="304" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,608) scale(1,-1)">Maximum</text>
+			<path d="M 442,308 L 465,308 Z" style="stroke: rgb(51%,24%,44%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<text x="474" y="304" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,608) scale(1,-1)">p99 under concurrent load</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,501 @@
+{
+  "status": "passed",
+  "gates": [
+    "Native rebuild, allocation probe, footprint, control and wire parity",
+    "Theorem checks and archived certificate counts",
+    "Legacy and typed four-robot Unix/lwIP exchanges, watchdog and interference profiles",
+    "Pairing, provenance, shared baselines, coverage and incident definitions",
+    "Complete replay of all primary trials",
+    "Complete replay of both failure-boundary sweeps",
+    "Regenerated bootstrap CIs and Holm-adjusted comparisons",
+    "Four-stamp clocks, typed frame contract, mixed commands, lost ACKs and epochs",
+    "Independent continuous route-cell checks, compound token releases and tracking headroom",
+    "Closed-loop native decisions, paid minimax replay, allocation and deadline measurements",
+    "Complete v2 primary replay, fixed airtime and development-trained scene switch",
+    "Held-out paired contrasts, equal-risk feasible mixtures and simultaneous population bounds",
+    "Primary-route outage interventions and clock-offset invariance",
+    "Regenerated paper tables, SVG figures and verified artifact links"
+  ],
+  "live_native_timings": [
+    {
+      "n": "4",
+      "iterations": "1000",
+      "min_us": "2.291",
+      "p50_us": "2.459",
+      "p95_us": "2.666",
+      "p99_us": "2.709",
+      "max_us": "2.875",
+      "workspace_bytes": "832",
+      "caller_state_bytes": "3464",
+      "heap_events": "0",
+      "heap_requested_bytes": "0"
+    },
+    {
+      "n": "8",
+      "iterations": "1000",
+      "min_us": "5.125",
+      "p50_us": "5.333",
+      "p95_us": "11.917",
+      "p99_us": "12.208",
+      "max_us": "115.792",
+      "workspace_bytes": "1664",
+      "caller_state_bytes": "6616",
+      "heap_events": "0",
+      "heap_requested_bytes": "0"
+    },
+    {
+      "n": "16",
+      "iterations": "1000",
+      "min_us": "14.375",
+      "p50_us": "16.250",
+      "p95_us": "32.834",
+      "p99_us": "33.250",
+      "max_us": "55.792",
+      "workspace_bytes": "3328",
+      "caller_state_bytes": "12920",
+      "heap_events": "0",
+      "heap_requested_bytes": "0"
+    },
+    {
+      "n": "32",
+      "iterations": "1000",
+      "min_us": "45.958",
+      "p50_us": "51.542",
+      "p95_us": "101.833",
+      "p99_us": "106.833",
+      "max_us": "552.708",
+      "workspace_bytes": "6656",
+      "caller_state_bytes": "25528",
+      "heap_events": "0",
+      "heap_requested_bytes": "0"
+    },
+    {
+      "n": "64",
+      "iterations": "1000",
+      "min_us": "147.541",
+      "p50_us": "166.166",
+      "p95_us": "809.500",
+      "p99_us": "7639.333",
+      "max_us": "37044.583",
+      "workspace_bytes": "13312",
+      "caller_state_bytes": "50744",
+      "heap_events": "0",
+      "heap_requested_bytes": "0"
+    }
+  ],
+  "theorem_checks": 39103,
+  "reference_csv_compared_in_this_run": true,
+  "finished_utc": "2026-12-02T13:30:19.379974+00:00",
+  "python": "3.14.7",
+  "transport": {
+    "robots": 4,
+    "frame_bytes_v2": 112,
+    "contention_workers": 8,
+    "lwip_source": "28a30be50357485569f12d23d617665d55e3ecc5e22c877deb15f4a264722f15",
+    "route_fixture": {
+      "scene": "crossing",
+      "regime": "light",
+      "seed": 9041,
+      "policy": "B-Full",
+      "robot": 0
+    },
+    "profiles": {
+      "local-idle": {
+        "transactions": 96,
+        "certificate_brakes": 0,
+        "expired_on_delivery": 0,
+        "watchdog_unobserved": 0,
+        "generation_to_accept": {
+          "observations": 96,
+          "deadline_ns": 1000000,
+          "misses": 0,
+          "p50_ns": 23833,
+          "p99_ns": 201333,
+          "max_ns": 201333
+        },
+        "generation_to_first_drive": {
+          "observations": 94,
+          "deadline_ns": 1000000,
+          "misses": 3,
+          "p50_ns": 87792,
+          "p99_ns": 1622708,
+          "max_ns": 1622708
+        },
+        "generation_to_expiry_observed": {
+          "observations": 96,
+          "deadline_ns": 5000000,
+          "misses": 3,
+          "p50_ns": 3089416,
+          "p99_ns": 8384916,
+          "max_ns": 8384916
+        },
+        "watchdog_lateness": {
+          "observations": 96,
+          "deadline_ns": 2000000,
+          "misses": 3,
+          "p50_ns": 89416,
+          "p99_ns": 5384916,
+          "max_ns": 5384916
+        },
+        "primary_route_replay": {
+          "endpoint_mm": 703,
+          "stopped_progress_mm": 681.368,
+          "generation_to_first_drive_ns": 56125,
+          "expiry_poll_lag_ns": 4339166,
+          "generation_to_rest_ns": 1459836333,
+          "drive_deadline_ns": 1000000,
+          "watchdog_lag_budget_ns": 2000000,
+          "drive_miss": false,
+          "expiry_miss": true
+        }
+      },
+      "local-loaded": {
+        "transactions": 96,
+        "certificate_brakes": 0,
+        "expired_on_delivery": 0,
+        "watchdog_unobserved": 0,
+        "generation_to_accept": {
+          "observations": 96,
+          "deadline_ns": 1000000,
+          "misses": 0,
+          "p50_ns": 20583,
+          "p99_ns": 27334,
+          "max_ns": 27334
+        },
+        "generation_to_first_drive": {
+          "observations": 94,
+          "deadline_ns": 1000000,
+          "misses": 3,
+          "p50_ns": 91250,
+          "p99_ns": 2748250,
+          "max_ns": 2748250
+        },
+        "generation_to_expiry_observed": {
+          "observations": 96,
+          "deadline_ns": 5000000,
+          "misses": 2,
+          "p50_ns": 3059542,
+          "p99_ns": 20418083,
+          "max_ns": 20418083
+        },
+        "watchdog_lateness": {
+          "observations": 96,
+          "deadline_ns": 2000000,
+          "misses": 2,
+          "p50_ns": 59542,
+          "p99_ns": 17418083,
+          "max_ns": 17418083
+        },
+        "primary_route_replay": {
+          "endpoint_mm": 703,
+          "stopped_progress_mm": 681.329,
+          "generation_to_first_drive_ns": 64292,
+          "expiry_poll_lag_ns": 2851042,
+          "generation_to_rest_ns": 1457053750,
+          "drive_deadline_ns": 1000000,
+          "watchdog_lag_budget_ns": 2000000,
+          "drive_miss": false,
+          "expiry_miss": true
+        }
+      },
+      "lwip-idle": {
+        "transactions": 96,
+        "certificate_brakes": 0,
+        "expired_on_delivery": 0,
+        "watchdog_unobserved": 0,
+        "generation_to_accept": {
+          "observations": 96,
+          "deadline_ns": 1000000,
+          "misses": 0,
+          "p50_ns": 13792,
+          "p99_ns": 97542,
+          "max_ns": 97542
+        },
+        "generation_to_first_drive": {
+          "observations": 95,
+          "deadline_ns": 1000000,
+          "misses": 5,
+          "p50_ns": 88917,
+          "p99_ns": 2836750,
+          "max_ns": 2836750
+        },
+        "generation_to_expiry_observed": {
+          "observations": 96,
+          "deadline_ns": 5000000,
+          "misses": 12,
+          "p50_ns": 3129125,
+          "p99_ns": 15757875,
+          "max_ns": 15757875
+        },
+        "watchdog_lateness": {
+          "observations": 96,
+          "deadline_ns": 2000000,
+          "misses": 12,
+          "p50_ns": 129125,
+          "p99_ns": 12757875,
+          "max_ns": 12757875
+        },
+        "primary_route_replay": {
+          "endpoint_mm": 703,
+          "stopped_progress_mm": 681.648,
+          "generation_to_first_drive_ns": 54125,
+          "expiry_poll_lag_ns": 3276958,
+          "generation_to_rest_ns": 1456075166,
+          "drive_deadline_ns": 1000000,
+          "watchdog_lag_budget_ns": 2000000,
+          "drive_miss": false,
+          "expiry_miss": true
+        }
+      },
+      "lwip-loaded": {
+        "transactions": 96,
+        "certificate_brakes": 0,
+        "expired_on_delivery": 0,
+        "watchdog_unobserved": 0,
+        "generation_to_accept": {
+          "observations": 96,
+          "deadline_ns": 1000000,
+          "misses": 0,
+          "p50_ns": 11750,
+          "p99_ns": 23750,
+          "max_ns": 23750
+        },
+        "generation_to_first_drive": {
+          "observations": 91,
+          "deadline_ns": 1000000,
+          "misses": 5,
+          "p50_ns": 112042,
+          "p99_ns": 149917,
+          "max_ns": 149917
+        },
+        "generation_to_expiry_observed": {
+          "observations": 96,
+          "deadline_ns": 5000000,
+          "misses": 7,
+          "p50_ns": 3051500,
+          "p99_ns": 17488042,
+          "max_ns": 17488042
+        },
+        "watchdog_lateness": {
+          "observations": 96,
+          "deadline_ns": 2000000,
+          "misses": 7,
+          "p50_ns": 51500,
+          "p99_ns": 14488042,
+          "max_ns": 14488042
+        },
+        "primary_route_replay": {
+          "endpoint_mm": 703,
+          "stopped_progress_mm": 681.401,
+          "generation_to_first_drive_ns": 47583,
+          "expiry_poll_lag_ns": 3624666,
+          "generation_to_rest_ns": 1457035666,
+          "drive_deadline_ns": 1000000,
+          "watchdog_lag_budget_ns": 2000000,
+          "drive_miss": false,
+          "expiry_miss": true
+        }
+      }
+    },
+    "unix_datagram": "passed",
+    "host_ipv4_udp": "permission_denied",
+    "host_ipv4_udp_detail": "bind(127.0.0.1): Operation not permitted",
+    "lwip_ipv4_udp": "passed",
+    "middleware": {
+      "ros_build": {
+        "status": "unavailable",
+        "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+      },
+      "dds": {
+        "status": "unavailable",
+        "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+      },
+      "zenoh": {
+        "status": "unavailable",
+        "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+      }
+    }
+  },
+  "live_max_across_fleet_p99_us": 7639.333,
+  "archived_max_across_fleet_p99_us": 138.834,
+  "final_heldout_trials": 6000,
+  "direct_ablation_trials": 720,
+  "development_trials": 1008,
+  "final_trial_sha256": "a80720d5bdaeb4409a55c452d2d80b43ab181df89d6be533136b229758fa6be4",
+  "deployment_requirements": {
+    "host_ipv4": false,
+    "live_rmw": false
+  },
+  "final_native_live": {
+    "application_profiles": [
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 11718125,
+        "p99_ns": 2326667,
+        "profile": "ambient",
+        "scene": "bottleneck",
+        "ticks": 367
+      },
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 2616042,
+        "p99_ns": 2075709,
+        "profile": "ambient",
+        "scene": "corridor",
+        "ticks": 286
+      },
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 2131208,
+        "p99_ns": 530083,
+        "profile": "ambient",
+        "scene": "crossing",
+        "ticks": 326
+      },
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 6774250,
+        "p99_ns": 5233209,
+        "profile": "competing_two_busy_processes",
+        "scene": "bottleneck",
+        "ticks": 367
+      },
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 7870333,
+        "p99_ns": 2849334,
+        "profile": "competing_two_busy_processes",
+        "scene": "corridor",
+        "ticks": 286
+      },
+      {
+        "budget_ns": 40000000,
+        "deadline_misses": 0,
+        "max_ns": 5937125,
+        "p99_ns": 1046250,
+        "profile": "competing_two_busy_processes",
+        "scene": "crossing",
+        "ticks": 326
+      }
+    ],
+    "application_scope": "Python closed-loop dispatch including codec, watchdog, simulated plant and swept scorer between tick-end callbacks; three seed-3 bursty routes, immutable map warmed, first sample includes fresh episode setup. No physical transmission or actuator.",
+    "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "final_object_text_bytes": 2128,
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fPIC"
+    ],
+    "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+    "incremental_linked_text": 2128,
+    "linked_text_bytes": {
+      "base": 8384,
+      "combined": 10512,
+      "final": 2128
+    },
+    "period_ns": 40000000,
+    "profiles": [
+      {
+        "budget_ns": 1000000,
+        "calibration_bytes": 37,
+        "calibration_calls": 1,
+        "caller_bytes_including_map": 8268,
+        "checksum": 32861,
+        "cold_ns": 1334,
+        "deadline_misses": 0,
+        "heap_bytes": 0,
+        "heap_calls": 0,
+        "map_bytes": 7752,
+        "max_ns": 1917,
+        "n": 4,
+        "p50_ns": 667,
+        "p95_ns": 1041,
+        "p99_ns": 1084,
+        "profile": "ambient",
+        "timed_hot": 2000
+      },
+      {
+        "budget_ns": 1000000,
+        "calibration_bytes": 37,
+        "calibration_calls": 1,
+        "caller_bytes_including_map": 4699408,
+        "checksum": 50622,
+        "cold_ns": 51292,
+        "deadline_misses": 0,
+        "heap_bytes": 0,
+        "heap_calls": 0,
+        "map_bytes": 4694272,
+        "max_ns": 159000,
+        "n": 64,
+        "p50_ns": 38417,
+        "p95_ns": 49250,
+        "p99_ns": 89583,
+        "profile": "ambient",
+        "timed_hot": 2000
+      },
+      {
+        "budget_ns": 1000000,
+        "calibration_bytes": 37,
+        "calibration_calls": 1,
+        "caller_bytes_including_map": 8268,
+        "checksum": 32861,
+        "cold_ns": 2750,
+        "deadline_misses": 0,
+        "heap_bytes": 0,
+        "heap_calls": 0,
+        "map_bytes": 7752,
+        "max_ns": 685958,
+        "n": 4,
+        "p50_ns": 750,
+        "p95_ns": 1750,
+        "p99_ns": 2042,
+        "profile": "competing_two_busy_processes",
+        "timed_hot": 2000
+      },
+      {
+        "budget_ns": 1000000,
+        "calibration_bytes": 37,
+        "calibration_calls": 1,
+        "caller_bytes_including_map": 4699408,
+        "checksum": 50622,
+        "cold_ns": 99083,
+        "deadline_misses": 6,
+        "heap_bytes": 0,
+        "heap_calls": 0,
+        "map_bytes": 4694272,
+        "max_ns": 3677625,
+        "n": 64,
+        "p50_ns": 41875,
+        "p95_ns": 85917,
+        "p99_ns": 302250,
+        "profile": "competing_two_busy_processes",
+        "timed_hot": 2000
+      }
+    ],
+    "scope": "route scheduler, reachable intervals, reservation admission and all scalar servos; three route checks per measured tick; excludes IO, offline maps, Python and hardware",
+    "size_of_conflict_entry": 6,
+    "stack_usage_compiler_report": [
+      "native/final_kernel.cpp:11:fb_grant\t0\tstatic",
+      "native/final_kernel.cpp:28:fb_token\t0\tstatic",
+      "native/final_kernel.cpp:38:fb_copy\t0\tstatic",
+      "native/final_kernel.cpp:47:fb_limit\t0\tstatic",
+      "native/final_kernel.cpp:51:fb_speed_step\t0\tstatic",
+      "native/final_kernel.cpp:64:fb_reachable\t0\tstatic",
+      "native/final_kernel.cpp:85:fb_progress_value\t0\tstatic",
+      "native/final_kernel.cpp:101:fb_safe_end\t0\tstatic",
+      "native/final_kernel.cpp:120:fb_authorize\t32\tstatic"
+    ]
+  },
+  "trial_sha256": "3207ac3a123e2ac05ca184bf755e509b5cc8e56ba3e25cb87c83bf944e236bbb"
+}

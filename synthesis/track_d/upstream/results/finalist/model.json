@@ -1,0 +1,32 @@
+{
+  "common25": {
+    "empirical": 1068,
+    "fixed": 160,
+    "fixed0": 0,
+    "fixed320": 320,
+    "rank": 40,
+    "rho": 583,
+    "robust": 3400,
+    "static": 2000
+  },
+  "stress20": {
+    "empirical": 700,
+    "fixed": 160,
+    "fixed0": 0,
+    "fixed320": 320,
+    "rank": 100,
+    "rho": 300,
+    "robust": 1900,
+    "static": 2000
+  },
+  "tail25": {
+    "empirical": 865,
+    "fixed": 160,
+    "fixed0": 0,
+    "fixed320": 320,
+    "rank": 40,
+    "rho": 109,
+    "robust": 1301,
+    "static": 2000
+  }
+}

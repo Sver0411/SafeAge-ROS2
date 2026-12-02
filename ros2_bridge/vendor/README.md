@@ -1,0 +1,5 @@
+# Pinned lwIP loopback dependency
+
+The archive packages 11 unmodified C translation units plus 42 unmodified upstream headers for the IPv4 UDP loopback fixture. The source is the lwIP 1.3.2 tree bundled with Arduino AVR Boards 1.8.8, under `firmwares/wifishield/wifiHD/src/SOFTWARE_FRAMEWORK/SERVICES/LWIP/lwip-1.3.2/src`. Source files retain the Swedish Institute of Computer Science BSD notices and their individual copyright and license terms. [Arduino AVR source tree](https://github.com/arduino/ArduinoCore-avr/tree/1.8.8/firmwares/wifishield/wifiHD/src/SOFTWARE_FRAMEWORK/SERVICES/LWIP/lwip-1.3.2/src)
+
+The archive SHA-256 is `28a30be50357485569f12d23d617665d55e3ecc5e22c877deb15f4a264722f15`. The clean build verifies this digest, extracts regular files into a temporary directory and compiles the stack. `--lwip-src` or the `LWIP_SRC` environment variable selects a separately supplied source tree and labels that provenance in the output. The single loopback netif exercises IPv4, UDP, pbuf allocation, checksums and port demultiplexing entirely in the host process. Host sockets and physical radios have separate evidence.

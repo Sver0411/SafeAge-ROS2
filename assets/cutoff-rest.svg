@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="960" height="337" preserveAspectRatio="xMinYMin meet" viewBox="0 0 960 337" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Three missed fleet deadlines · motion through rest</title>
+	<desc>Loss replay, all radio stops at 24 s. Four late robots across three previously inspected seed bundles.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="960" height="337"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-337)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="960" height="337" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="302" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,604) scale(1,-1)">Three missed fleet deadlines · motion through rest</text>
+			<text x="24" y="276" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,552) scale(1,-1)">Loss replay, all radio stops at 24 s. Four late robots across three previously inspected seed bundles.</text>
+			<text x="24" y="239" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Seed / robot</text>
+			<text x="155" y="239" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Gap at cap</text>
+			<text x="285" y="239" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Speed at cap</text>
+			<text x="456" y="239" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Arrival (circle) and final rest (square)</text>
+			<path d="M 458,223 L 458,69 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="446.324" y="44" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,88) scale(1,-1)">24.0</text>
+			<path d="M 570,223 L 570,69 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="558.3239999999995" y="44" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,88) scale(1,-1)">24.2</text>
+			<path d="M 682,223 L 682,69 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="670.3239999999992" y="44" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,88) scale(1,-1)">24.4</text>
+			<path d="M 794,223 L 794,69 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="782.3240000000008" y="44" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,88) scale(1,-1)">24.6</text>
+			<path d="M 906,223 L 906,69 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="894.3240000000004" y="44" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,88) scale(1,-1)">24.8</text>
+			<text x="24" y="200" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,400) scale(1,-1)">105 / 1</text>
+			<text x="155" y="200" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,400) scale(1,-1)">24.2 mm</text>
+			<text x="285" y="200" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,400) scale(1,-1)">0.250 m/s</text>
+			<path d="M 458,205 L 570,205 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="480.3999999999995" cy="205" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="565.9999999999995" y="201" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="24" y="164" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">105 / 3</text>
+			<text x="155" y="164" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">129.7 mm</text>
+			<text x="285" y="164" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">0.580 m/s</text>
+			<path d="M 458,169 L 726.8,169 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="614.8000000000006" cy="169" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="722.8000000000002" y="165" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="24" y="128" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,256) scale(1,-1)">109 / 3</text>
+			<text x="155" y="128" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,256) scale(1,-1)">267.7 mm</text>
+			<text x="285" y="128" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,256) scale(1,-1)">0.834 m/s</text>
+			<path d="M 458,133 L 838.8,133 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="726.8000000000002" cy="133" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="834.7999999999998" y="129" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="24" y="92" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,184) scale(1,-1)">116 / 3</text>
+			<text x="155" y="92" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,184) scale(1,-1)">65.4 mm</text>
+			<text x="285" y="92" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,184) scale(1,-1)">0.412 m/s</text>
+			<path d="M 458,97 L 637.2,97 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="547.6000000000001" cy="97" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="633.2000000000002" y="93" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="624.824" y="19" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,38) scale(1,-1)">Time since mission start (s)</text>
+		</g>
+	</g>
+</svg>

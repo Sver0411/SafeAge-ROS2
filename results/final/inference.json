@@ -1,0 +1,46 @@
+{
+  "direct_ablations": [
+    "B-NoConf",
+    "B-NoSched",
+    "B-NoReservation"
+  ],
+  "direct_csv_sha256": "09652a7d211f1f2394470487fda9df0c22bd5f9a02c793ad8919af6a0297e4d3",
+  "family_alpha": 0.05,
+  "one_sided_alpha_per_bound": 0.0009615384615384616,
+  "risk_budget": 0.05,
+  "seed_bundles": 20,
+  "bundles_with_any_event": 0,
+  "bundle_risk_upper_95": 0.13910834066826525,
+  "full_episode_risk_simultaneous_upper": 0.2934411621724288,
+  "full_throughput_simultaneous_lower": 1.4728911536193436,
+  "optimistic_frontier_upper": 35.098779327863994,
+  "certified_dominance": false,
+  "bootstrap_draws": 4096,
+  "bootstrap_hull_gap": {
+    "equal-observed": {
+      "feasible_draws": 4096,
+      "low": -0.40174992920572805,
+      "high": -0.17016552770000004
+    },
+    "0": {
+      "feasible_draws": 4096,
+      "low": -0.40174992920572805,
+      "high": -0.17016552770000004
+    },
+    "0.01": {
+      "feasible_draws": 4096,
+      "low": -0.40174992920572805,
+      "high": -0.17016552770000004
+    },
+    "0.05": {
+      "feasible_draws": 4096,
+      "low": -0.40174992920572805,
+      "high": -0.17016552770000004
+    },
+    "0.15": {
+      "feasible_draws": 4096,
+      "low": -0.40174992920572805,
+      "high": -0.17016552770000004
+    }
+  }
+}

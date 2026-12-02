@@ -1,0 +1,108 @@
+{
+  "scope": "Static departure-order feasibility on frozen 40-mm route map. Development seeds 0..19.",
+  "staging_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cell_mm": 40,
+  "scenes": {
+    "crossing": {
+      "maps_with_complete_order": 20,
+      "number_of_complete_orders_histogram": {
+        "4": 1,
+        "6": 1,
+        "12": 9,
+        "24": 9
+      },
+      "reachable_nonterminal_subsets_with_no_departure": 0,
+      "first_valid_order_by_seed": [
+        "0123",
+        "0123",
+        "0123",
+        "1203",
+        "1203",
+        "0123",
+        "0123",
+        "0123",
+        "1203",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "1203"
+      ],
+      "actors_reaching_nominal_bay": 80,
+      "max_follower_setback_mm": 0
+    },
+    "corridor": {
+      "maps_with_complete_order": 20,
+      "number_of_complete_orders_histogram": {
+        "6": 20
+      },
+      "reachable_nonterminal_subsets_with_no_departure": 0,
+      "first_valid_order_by_seed": [
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123"
+      ],
+      "actors_reaching_nominal_bay": 40,
+      "max_follower_setback_mm": 464
+    },
+    "bottleneck": {
+      "maps_with_complete_order": 20,
+      "number_of_complete_orders_histogram": {
+        "6": 20
+      },
+      "reachable_nonterminal_subsets_with_no_departure": 0,
+      "first_valid_order_by_seed": [
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123",
+        "0123"
+      ],
+      "actors_reaching_nominal_bay": 40,
+      "max_follower_setback_mm": 459
+    }
+  }
+}

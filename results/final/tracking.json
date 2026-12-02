@@ -1,0 +1,32 @@
+{
+  "model": "continuous critically damped inner tracker, exact piecewise-constant input step",
+  "position_bound_m": 0.00125,
+  "velocity_bound_m_s": 0.0036787944117144234,
+  "reference_speed_m_s": 0.8563212055882856,
+  "reference_accel_m_s2": 1.3005696447062847,
+  "reference_pair_surface_reserve_m": 0.0625,
+  "disturbance_bound_m_s2": 0.02,
+  "omega_per_s": 4.0,
+  "sample_step_s": 0.005,
+  "actuator_limit_is_command": true,
+  "cases": [
+    {
+      "input": "constant",
+      "max_position_error_m": 0.0012499999999994777,
+      "max_speed_error_m_s": 0.0018393972058572076,
+      "max_feedback_accel_m_s2": 0.022706705664732235
+    },
+    {
+      "input": "sign-flip",
+      "max_position_error_m": 0.0012499981370285495,
+      "max_speed_error_m_s": 0.003678785408900439,
+      "max_feedback_accel_m_s2": 0.025413398081663784
+    },
+    {
+      "input": "rotating",
+      "max_position_error_m": 0.0008712373760529261,
+      "max_speed_error_m_s": 0.002440845190926474,
+      "max_feedback_accel_m_s2": 0.023147072297723736
+    }
+  ]
+}

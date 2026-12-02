@@ -1,0 +1,98 @@
+{
+  "seed_bundles": 144,
+  "alpha_per_bound": 0.004166666666666667,
+  "strata": {
+    "telemetry-only": {
+      "arms": {
+        "B": {
+          "episodes": 1728,
+          "throughput": 18.20148265519734,
+          "safe_completions": 1722,
+          "event_episodes": 0,
+          "event_bundles": 0,
+          "population_risk_upper": 0.037344812954832995,
+          "unresolved_episodes": 0,
+          "terminal_stalls": 0,
+          "tx_bytes": 172616080,
+          "reserved_bytes": 198658320
+        },
+        "D": {
+          "episodes": 1728,
+          "throughput": 16.57205357361111,
+          "safe_completions": 1727,
+          "event_episodes": 0,
+          "event_bundles": 0,
+          "population_risk_upper": 0.037344812954832995,
+          "unresolved_episodes": 1,
+          "terminal_stalls": 0,
+          "tx_bytes": 705778640,
+          "reserved_bytes": 729520960
+        }
+      },
+      "paired_B_minus_D": {
+        "throughput_agents_min": {
+          "delta": 1.6294290815862267,
+          "lower": -9.406511117339576,
+          "upper": 12.665369280512028,
+          "wins": 144,
+          "ties": 0,
+          "losses": 0
+        },
+        "safe_completed": {
+          "delta": -0.0028935185185185184,
+          "lower": -0.2787920234916636,
+          "upper": 0.2730049864546265,
+          "wins": 1,
+          "ties": 137,
+          "losses": 6
+        }
+      }
+    },
+    "ideal-local": {
+      "arms": {
+        "B": {
+          "episodes": 1728,
+          "throughput": 18.34945949414815,
+          "safe_completions": 1726,
+          "event_episodes": 0,
+          "event_bundles": 0,
+          "population_risk_upper": 0.037344812954832995,
+          "unresolved_episodes": 0,
+          "terminal_stalls": 0,
+          "tx_bytes": 171213280,
+          "reserved_bytes": 196900032
+        },
+        "D": {
+          "episodes": 1728,
+          "throughput": 17.02558544236111,
+          "safe_completions": 1728,
+          "event_episodes": 0,
+          "event_bundles": 0,
+          "population_risk_upper": 0.037344812954832995,
+          "unresolved_episodes": 0,
+          "terminal_stalls": 0,
+          "tx_bytes": 680489936,
+          "reserved_bytes": 702910880
+        }
+      },
+      "paired_B_minus_D": {
+        "throughput_agents_min": {
+          "delta": 1.323874051787037,
+          "lower": -9.712066147138765,
+          "upper": 12.359814250712839,
+          "wins": 141,
+          "ties": 0,
+          "losses": 3
+        },
+        "safe_completed": {
+          "delta": -0.0011574074074074073,
+          "lower": -0.27705591238055244,
+          "upper": 0.27474109756573767,
+          "wins": 0,
+          "ties": 142,
+          "losses": 2
+        }
+      }
+    }
+  }
+}

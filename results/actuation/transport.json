@@ -1,0 +1,229 @@
+{
+  "robots": 4,
+  "frame_bytes_v2": 112,
+  "contention_workers": 8,
+  "lwip_source": "28a30be50357485569f12d23d617665d55e3ecc5e22c877deb15f4a264722f15",
+  "route_fixture": {
+    "scene": "crossing",
+    "regime": "light",
+    "seed": 9041,
+    "policy": "B-Full",
+    "robot": 0
+  },
+  "profiles": {
+    "local-idle": {
+      "transactions": 96,
+      "certificate_brakes": 0,
+      "expired_on_delivery": 0,
+      "watchdog_unobserved": 0,
+      "generation_to_accept": {
+        "observations": 96,
+        "deadline_ns": 1000000,
+        "misses": 0,
+        "p50_ns": 21417,
+        "p99_ns": 68667,
+        "max_ns": 68667
+      },
+      "generation_to_first_drive": {
+        "observations": 96,
+        "deadline_ns": 1000000,
+        "misses": 0,
+        "p50_ns": 88792,
+        "p99_ns": 530125,
+        "max_ns": 530125
+      },
+      "generation_to_expiry_observed": {
+        "observations": 96,
+        "deadline_ns": 5000000,
+        "misses": 0,
+        "p50_ns": 3082459,
+        "p99_ns": 3652542,
+        "max_ns": 3652542
+      },
+      "watchdog_lateness": {
+        "observations": 96,
+        "deadline_ns": 2000000,
+        "misses": 0,
+        "p50_ns": 82459,
+        "p99_ns": 652542,
+        "max_ns": 652542
+      },
+      "primary_route_replay": {
+        "endpoint_mm": 703,
+        "stopped_progress_mm": 681.43,
+        "generation_to_first_drive_ns": 50709,
+        "expiry_poll_lag_ns": 608459,
+        "generation_to_rest_ns": 1456518417,
+        "drive_deadline_ns": 1000000,
+        "watchdog_lag_budget_ns": 2000000,
+        "drive_miss": false,
+        "expiry_miss": false
+      }
+    },
+    "local-loaded": {
+      "transactions": 96,
+      "certificate_brakes": 0,
+      "expired_on_delivery": 0,
+      "watchdog_unobserved": 0,
+      "generation_to_accept": {
+        "observations": 96,
+        "deadline_ns": 1000000,
+        "misses": 0,
+        "p50_ns": 20792,
+        "p99_ns": 111583,
+        "max_ns": 111583
+      },
+      "generation_to_first_drive": {
+        "observations": 88,
+        "deadline_ns": 1000000,
+        "misses": 10,
+        "p50_ns": 92500,
+        "p99_ns": 2847125,
+        "max_ns": 2847125
+      },
+      "generation_to_expiry_observed": {
+        "observations": 96,
+        "deadline_ns": 5000000,
+        "misses": 15,
+        "p50_ns": 3095667,
+        "p99_ns": 15104583,
+        "max_ns": 15104583
+      },
+      "watchdog_lateness": {
+        "observations": 96,
+        "deadline_ns": 2000000,
+        "misses": 15,
+        "p50_ns": 95667,
+        "p99_ns": 12104583,
+        "max_ns": 12104583
+      },
+      "primary_route_replay": {
+        "endpoint_mm": 703,
+        "stopped_progress_mm": 681.387,
+        "generation_to_first_drive_ns": 61250,
+        "expiry_poll_lag_ns": 2643459,
+        "generation_to_rest_ns": 1458459375,
+        "drive_deadline_ns": 1000000,
+        "watchdog_lag_budget_ns": 2000000,
+        "drive_miss": false,
+        "expiry_miss": true
+      }
+    },
+    "lwip-idle": {
+      "transactions": 96,
+      "certificate_brakes": 0,
+      "expired_on_delivery": 0,
+      "watchdog_unobserved": 0,
+      "generation_to_accept": {
+        "observations": 96,
+        "deadline_ns": 1000000,
+        "misses": 1,
+        "p50_ns": 12500,
+        "p99_ns": 1464917,
+        "max_ns": 1464917
+      },
+      "generation_to_first_drive": {
+        "observations": 95,
+        "deadline_ns": 1000000,
+        "misses": 7,
+        "p50_ns": 104625,
+        "p99_ns": 2239500,
+        "max_ns": 2239500
+      },
+      "generation_to_expiry_observed": {
+        "observations": 96,
+        "deadline_ns": 5000000,
+        "misses": 4,
+        "p50_ns": 3102167,
+        "p99_ns": 7610709,
+        "max_ns": 7610709
+      },
+      "watchdog_lateness": {
+        "observations": 96,
+        "deadline_ns": 2000000,
+        "misses": 4,
+        "p50_ns": 102167,
+        "p99_ns": 4610709,
+        "max_ns": 4610709
+      },
+      "primary_route_replay": {
+        "endpoint_mm": 703,
+        "stopped_progress_mm": 681.432,
+        "generation_to_first_drive_ns": 67042,
+        "expiry_poll_lag_ns": 1197084,
+        "generation_to_rest_ns": 1462342209,
+        "drive_deadline_ns": 1000000,
+        "watchdog_lag_budget_ns": 2000000,
+        "drive_miss": false,
+        "expiry_miss": false
+      }
+    },
+    "lwip-loaded": {
+      "transactions": 96,
+      "certificate_brakes": 0,
+      "expired_on_delivery": 0,
+      "watchdog_unobserved": 0,
+      "generation_to_accept": {
+        "observations": 96,
+        "deadline_ns": 1000000,
+        "misses": 0,
+        "p50_ns": 10375,
+        "p99_ns": 23833,
+        "max_ns": 23833
+      },
+      "generation_to_first_drive": {
+        "observations": 94,
+        "deadline_ns": 1000000,
+        "misses": 2,
+        "p50_ns": 110833,
+        "p99_ns": 222667,
+        "max_ns": 222667
+      },
+      "generation_to_expiry_observed": {
+        "observations": 96,
+        "deadline_ns": 5000000,
+        "misses": 2,
+        "p50_ns": 3053750,
+        "p99_ns": 37053042,
+        "max_ns": 37053042
+      },
+      "watchdog_lateness": {
+        "observations": 96,
+        "deadline_ns": 2000000,
+        "misses": 2,
+        "p50_ns": 53750,
+        "p99_ns": 34053042,
+        "max_ns": 34053042
+      },
+      "primary_route_replay": {
+        "endpoint_mm": 703,
+        "stopped_progress_mm": 681.359,
+        "generation_to_first_drive_ns": 63708,
+        "expiry_poll_lag_ns": 4223042,
+        "generation_to_rest_ns": 1457583792,
+        "drive_deadline_ns": 1000000,
+        "watchdog_lag_budget_ns": 2000000,
+        "drive_miss": false,
+        "expiry_miss": true
+      }
+    }
+  },
+  "unix_datagram": "passed",
+  "host_ipv4_udp": "permission_denied",
+  "host_ipv4_udp_detail": "bind(127.0.0.1): Operation not permitted",
+  "lwip_ipv4_udp": "passed",
+  "middleware": {
+    "ros_build": {
+      "status": "unavailable",
+      "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+    },
+    "dds": {
+      "status": "unavailable",
+      "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+    },
+    "zenoh": {
+      "status": "unavailable",
+      "reason": "ros2 and/or colcon unavailable; /opt/ros/jazzy/setup.sh unavailable; Docker: failed to connect to the docker API at unix://~/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix ~/.docker/run/docker.sock: connect: no such file or directory"
+    }
+  }
+}

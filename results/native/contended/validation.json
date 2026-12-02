@@ -1,0 +1,85 @@
+{
+  "os": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "compile_flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fPIC"
+  ],
+  "seed": 7291406,
+  "text_bytes": 8384,
+  "linked_library_bytes": 34184,
+  "linked_library_sha256": "ee8981cefeb23c2f0bdd92c55163db47b700253b4258354bb820d6845d353391",
+  "linked_library_sections": "Segment __TEXT: 16384\n\tSection __text: 8384\n\tSection __stubs: 24\n\tSection __const: 32\n\ttotal 8440\nSegment __DATA_CONST: 16384\n\tSection __got: 24\n\ttotal 24\nSegment __LINKEDIT: 16384\ntotal 49152\n",
+  "undefined_kernel_object_symbols": [
+    "",
+    "build/native/safeage.o:",
+    "___stack_chk_fail",
+    "___stack_chk_guard",
+    "_hypot",
+    "",
+    "build/native/safeage_services.o:",
+    "___stack_chk_fail",
+    "___stack_chk_guard",
+    "_hypot",
+    "_sa_schedule"
+  ],
+  "compiler_stack_usage": [
+    "native/safeage_core.cpp:161:sa_workspace_bytes\t0\tstatic",
+    "native/safeage_core.cpp:163:sa_filter\t2560\tstatic",
+    "native/safeage_core.cpp:52:_ZN12_GLOBAL__N_17prepareERK8sa_stateS2_ddd7sa_vec2RK9sa_configdR7sa_workRNS_4AgesE\t176\tstatic",
+    "native/safeage_core.cpp:187:_ZZ9sa_filterENK3$_0clE7sa_vec2S0_d\t48\tstatic",
+    "native/safeage_core.cpp:114:_ZN12_GLOBAL__N_114geometric_rowsERK7sa_workPS1_RKNS_7SupportES6_7sa_vec2S7_dRNS_7MarginsE\t16\tstatic",
+    "native/safeage_core.cpp:224:sa_schedule\t560\tstatic",
+    "native/safeage_core.cpp:249:sa_encode\t0\tstatic",
+    "native/safeage_core.cpp:263:sa_decode\t96\tstatic",
+    "native/safeage_core.cpp:151:_ZN12_GLOBAL__N_110get_doubleEPKhb\t0\tstatic",
+    "native/safeage_services.cpp:22:sa_calibration_init\t0\tstatic",
+    "native/safeage_services.cpp:36:sa_calibration_step\t0\tstatic",
+    "native/safeage_services.cpp:60:sa_priority\t2416\tstatic"
+  ],
+  "heap_probe": "dyld interpose",
+  "positive_control": "allocator positive control: 1 calls, 37 bytes",
+  "measured_heap_scope": "single native thread; one first call plus all timed calls per N",
+  "timed_work": "0.5 s projected slack to walls, four obstacles and all pairs; age-envelope finite differences and top-1 grant; one encode and decode on ACK; ACK EWMA; per-agent conformal resolve/issue and guard; exact four-vertex all-pair/obstacle/wall filter. Python and network I/O excluded",
+  "filter_parity": {
+    "cases": 250,
+    "classifications": {
+      "nominal": 16,
+      "partial": 50,
+      "backup": 184
+    },
+    "cpp_ctypes_bit_identical_bytes": 26124,
+    "independent_python_max_abs_error": 8.415490526658687e-14,
+    "continuous_path_sample_checks": 2178
+  },
+  "independent_control_bit_exact": {
+    "cases": 768,
+    "classifications": {
+      "nominal": 131,
+      "partial": 44,
+      "backup": 593
+    },
+    "output_bytes": 43008,
+    "sha256": "a41dac6638ce24c7968812c9774d4ecd612914618d7d56a5798d670b25180875",
+    "checks": "independent Python direct geometry vs native controls, blend and slack"
+  },
+  "services_parity": {
+    "calibration_ticks": 4800,
+    "calibration_misses": 272,
+    "calibration_level_bit_exact": true,
+    "geometric_top_k_fixtures": 100
+  },
+  "independent_wire_bit_exact_cases": 512,
+  "timing_context": "Captured during concurrent workspace experiment batch. Host CPU affinity, frequency and unrelated workload were uncontrolled.",
+  "capture_utc": "2026-12-02T12:01:39.334076+00:00",
+  "cpu_model": "Apple M1",
+  "logical_cpus": 8
+}

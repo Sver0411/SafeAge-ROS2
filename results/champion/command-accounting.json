@@ -1,0 +1,46 @@
+{
+  "local-idle": {
+    "delivered_command_callbacks": 151,
+    "observed_positive_programs": 79,
+    "no_positive_program": 72,
+    "receipt_to_drive_misses": 0,
+    "admission_to_drive_misses": 0,
+    "brake_observed": 11,
+    "brake_after_expiry": 0,
+    "replaced_before_brake": 68,
+    "rest_observed": 6
+  },
+  "local-loaded": {
+    "delivered_command_callbacks": 148,
+    "observed_positive_programs": 78,
+    "no_positive_program": 70,
+    "receipt_to_drive_misses": 0,
+    "admission_to_drive_misses": 0,
+    "brake_observed": 11,
+    "brake_after_expiry": 0,
+    "replaced_before_brake": 67,
+    "rest_observed": 6
+  },
+  "lwip-idle": {
+    "delivered_command_callbacks": 117,
+    "observed_positive_programs": 76,
+    "no_positive_program": 41,
+    "receipt_to_drive_misses": 0,
+    "admission_to_drive_misses": 0,
+    "brake_observed": 9,
+    "brake_after_expiry": 0,
+    "replaced_before_brake": 67,
+    "rest_observed": 6
+  },
+  "lwip-loaded": {
+    "delivered_command_callbacks": 148,
+    "observed_positive_programs": 78,
+    "no_positive_program": 70,
+    "receipt_to_drive_misses": 0,
+    "admission_to_drive_misses": 0,
+    "brake_observed": 11,
+    "brake_after_expiry": 0,
+    "replaced_before_brake": 67,
+    "rest_observed": 6
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "crossing": "B-NoCopy",
+  "corridor": "B-NoConf",
+  "bottleneck": "B-NoReservation"
+}

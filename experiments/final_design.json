@@ -1,0 +1,21 @@
+{
+  "protocol": "Finalist B reservation experiment, v2",
+  "development_seeds_for_controller": [0, 19],
+  "development_seeds_for_scene_switch": [0, 4, 8, 12],
+  "held_out_seeds": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120],
+  "scenes": ["crossing", "corridor", "bottleneck"],
+  "regimes": ["light", "bursty", "outage", "shifted-multipath"],
+  "plant": {"robots": 4, "hz": 25, "horizon_s": 24, "radius_m": 0.16, "surface_reserve_m": 0.06, "speed_cap_m_s": 0.86, "accel_cap_m_s2": 1.35},
+  "full": "B-Full",
+  "scene_switch": "Dev-SceneSwitch",
+  "switch_rule": "Observe only the public scene at dispatch. Among registered, resource-matched alternatives, choose the one with the highest development mean throughput with empirical swept-violation risk at most 0.05 within that scene. Break ties by safe fleet completion, then policy name. If none is feasible, minimize risk first. Hold the selected policy for the entire mission.",
+  "estimand": "Uniform mean across 12 cells, independent paired seed bundles. Throughput is mean individual arrivals per elapsed minute. Safe completion requires all four arrivals within 24 s and no swept reserve breach. An episode-level lottery selects a fixed policy with probabilities independent of scene and tape.",
+  "primary_population_risk_budget": 0.05,
+  "descriptive_risk_budgets": [0, 0.01, 0.05, 0.15],
+  "bootstrap_draws": 4096,
+  "bootstrap_seed": 41031,
+  "primary_family": "Two outcomes (safe fleet completion and throughput) for each resource-matched comparator including the development-trained switch. Two-sided exact paired sign tests and pooled Holm correction. Percentile intervals resample complete seed bundles.",
+  "hull_inference": "Reoptimize comparator lottery in each paired bootstrap resample at full observed risk and fixed registered risk levels. Also give a one-sided 95% familywise distribution-free dominance test at 5% risk with a simultaneous optimistic comparator envelope and finalist safety upper bound. Report every sign, tie, infeasible draw and every scene-radio cell.",
+  "throughput_bound_agents_min": 40,
+  "observations": "Simulator counterfactual radio tapes, not measured RF. The fully visible local sensitivity has separate sensing rights. Zero-delay and free-local-information arms are excluded from the telemetry-only mixture and are reported separately."
+}

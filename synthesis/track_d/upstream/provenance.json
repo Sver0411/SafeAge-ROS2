@@ -1,0 +1,14 @@
+{
+  "revision": "0995184",
+  "sha256": {
+    "finalist/simulation.py": "71241182da10fbaa1192025b6807107d249fad95fa9ac30afd76ede0256e20d0",
+    "finalist/geometry.py": "5e3b8de445a1c9243b85bfc6c2a26cf61875e686909f93ad2a5b5e429da9fae1",
+    "finalist/progress_policy.py": "215ef8582b70223b92b060a062daf9d6cb49161443f049526ef93373678989e2",
+    "finalist/reservation.py": "6456f076e187366e801e507fff9b63bacad0f8e2847bca718828dd6d3fd5edc7",
+    "native/finalist_reference.py": "c1f652f944b92ce2424b667ae97712350b750aa165d91a5a7995d2b4a27ec02a",
+    "native/reference.py": "8d2ac7479d0ad6ec36b9d107eced11994a2902f9d2fa8f44e127c95b54c20915",
+    "safeage/scenes.py": "96c0c239c4d5c405ec76b9ac2078e270c101c98bb25ce96a4d985252e18df75c",
+    "results/finalist/model.json": "986437aff31652cf8f8720d10d04c35f25357376a769b13bb221d4eee44c73d5",
+    "results/progress_revision/selection.json": "250d8643ef0fc4d8581533432ec29f7b6d94ed98d78f5dfcb2422d7bbc3f24c0"
+  }
+}

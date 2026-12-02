@@ -1,0 +1,270 @@
+{
+  "bundles": 144,
+  "cells_per_bundle": 12,
+  "alpha_per_bound": 0.0016129032258064516,
+  "arms": {
+    "Champion": {
+      "episodes": 1728,
+      "throughput": 18.20626992965162,
+      "safe_completions": 1717,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "Scene-Switch-Original": {
+      "episodes": 1728,
+      "throughput": 18.352854104050348,
+      "safe_completions": 1723,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "Scene-Switch-Retuned": {
+      "episodes": 1728,
+      "throughput": 18.329994436870372,
+      "safe_completions": 1724,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "Champion-FIFO": {
+      "episodes": 1728,
+      "throughput": 18.062841180248263,
+      "safe_completions": 1718,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-Full": {
+      "episodes": 1728,
+      "throughput": 18.092986947689237,
+      "safe_completions": 1723,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-NoSched": {
+      "episodes": 1728,
+      "throughput": 17.902126857375,
+      "safe_completions": 1709,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-NoConf": {
+      "episodes": 1728,
+      "throughput": 18.10021123310359,
+      "safe_completions": 1722,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-NoCopy": {
+      "episodes": 1728,
+      "throughput": 18.09143042275868,
+      "safe_completions": 1722,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-BlindCopy": {
+      "episodes": 1728,
+      "throughput": 17.996749662611112,
+      "safe_completions": 1715,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "B-NoReservation": {
+      "episodes": 1728,
+      "throughput": 15.379073557843173,
+      "safe_completions": 1389,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    },
+    "D-CommonPort": {
+      "episodes": 1728,
+      "throughput": 12.12708566107639,
+      "safe_completions": 1441,
+      "event_episodes": 0,
+      "event_bundles": 0,
+      "population_risk_upper": 0.04366865396325709
+    }
+  },
+  "paired": {
+    "Scene-Switch-Original": {
+      "throughput_agents_min": {
+        "delta": -0.1465841743987269,
+        "lower": -12.099937472429216,
+        "wins": 43,
+        "losses": 101,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.003472222222222222,
+        "lower": -0.30230605467298444,
+        "wins": 2,
+        "losses": 8,
+        "ties": 134
+      }
+    },
+    "Scene-Switch-Retuned": {
+      "throughput_agents_min": {
+        "delta": -0.12372450721875003,
+        "lower": -12.077077805249239,
+        "wins": 48,
+        "losses": 96,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.004050925925925926,
+        "lower": -0.30288475837668816,
+        "wins": 2,
+        "losses": 9,
+        "ties": 133
+      }
+    },
+    "Champion-FIFO": {
+      "throughput_agents_min": {
+        "delta": 0.14342874940335648,
+        "lower": -11.809924548627132,
+        "wins": 100,
+        "losses": 44,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.0005787037037037037,
+        "lower": -0.29941253615446595,
+        "wins": 4,
+        "losses": 5,
+        "ties": 135
+      }
+    },
+    "B-Full": {
+      "throughput_agents_min": {
+        "delta": 0.11328298196238423,
+        "lower": -11.840070316068104,
+        "wins": 96,
+        "losses": 48,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.003472222222222222,
+        "lower": -0.30230605467298444,
+        "wins": 0,
+        "losses": 6,
+        "ties": 138
+      }
+    },
+    "B-NoSched": {
+      "throughput_agents_min": {
+        "delta": 0.3041430722766203,
+        "lower": -11.649210225753869,
+        "wins": 126,
+        "losses": 18,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": 0.004629629629629629,
+        "lower": -0.2942042028211326,
+        "wins": 11,
+        "losses": 3,
+        "ties": 130
+      }
+    },
+    "B-NoConf": {
+      "throughput_agents_min": {
+        "delta": 0.10605869654803235,
+        "lower": -11.847294601482456,
+        "wins": 98,
+        "losses": 46,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.0028935185185185184,
+        "lower": -0.30172735096928077,
+        "wins": 3,
+        "losses": 8,
+        "ties": 133
+      }
+    },
+    "B-NoCopy": {
+      "throughput_agents_min": {
+        "delta": 0.11483950689293979,
+        "lower": -11.838513791137549,
+        "wins": 98,
+        "losses": 46,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": -0.0028935185185185184,
+        "lower": -0.30172735096928077,
+        "wins": 1,
+        "losses": 6,
+        "ties": 137
+      }
+    },
+    "B-BlindCopy": {
+      "throughput_agents_min": {
+        "delta": 0.20952026704050922,
+        "lower": -11.743833030989979,
+        "wins": 109,
+        "losses": 35,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": 0.0011574074074074073,
+        "lower": -0.29767642504335484,
+        "wins": 8,
+        "losses": 6,
+        "ties": 130
+      }
+    },
+    "B-NoReservation": {
+      "throughput_agents_min": {
+        "delta": 2.827196371808449,
+        "lower": -9.12615692622204,
+        "wins": 112,
+        "losses": 32,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": 0.1898148148148148,
+        "lower": -0.10901901763594743,
+        "wins": 122,
+        "losses": 1,
+        "ties": 21
+      }
+    },
+    "D-CommonPort": {
+      "throughput_agents_min": {
+        "delta": 6.079184268575231,
+        "lower": -5.874169029455258,
+        "wins": 144,
+        "losses": 0,
+        "ties": 0
+      },
+      "safe_completed": {
+        "delta": 0.1597222222222222,
+        "lower": -0.13911161022854002,
+        "wins": 131,
+        "losses": 0,
+        "ties": 13
+      }
+    }
+  },
+  "empirical_throughput_hull": [
+    18.352854104050348,
+    "Scene-Switch-Original",
+    1.0,
+    ""
+  ],
+  "empirical_safe_completion_hull_count": 1724,
+  "population_dominance": false,
+  "geometry_scope_by_scene": {
+    "crossing": 0,
+    "corridor": 144,
+    "bottleneck": 144
+  }
+}

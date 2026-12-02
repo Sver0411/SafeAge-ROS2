@@ -1,0 +1,171 @@
+{
+  "application_profiles": [
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 0,
+      "max_ns": 29041875,
+      "p99_ns": 20200625,
+      "profile": "ambient",
+      "scene": "bottleneck",
+      "ticks": 367
+    },
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 0,
+      "max_ns": 27838792,
+      "p99_ns": 12312417,
+      "profile": "ambient",
+      "scene": "corridor",
+      "ticks": 286
+    },
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 0,
+      "max_ns": 2017584,
+      "p99_ns": 269959,
+      "profile": "ambient",
+      "scene": "crossing",
+      "ticks": 326
+    },
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 1,
+      "max_ns": 43148292,
+      "p99_ns": 16801750,
+      "profile": "competing_two_busy_processes",
+      "scene": "bottleneck",
+      "ticks": 367
+    },
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 0,
+      "max_ns": 36053083,
+      "p99_ns": 11262750,
+      "profile": "competing_two_busy_processes",
+      "scene": "corridor",
+      "ticks": 286
+    },
+    {
+      "budget_ns": 40000000,
+      "deadline_misses": 0,
+      "max_ns": 28659167,
+      "p99_ns": 8289000,
+      "profile": "competing_two_busy_processes",
+      "scene": "crossing",
+      "ticks": 326
+    }
+  ],
+  "application_scope": "Python closed-loop dispatch including codec, watchdog, simulated plant and swept scorer between tick-end callbacks; three seed-3 bursty routes, immutable map warmed, first sample includes fresh episode setup. No physical transmission or actuator.",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "final_object_text_bytes": 2128,
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fPIC"
+  ],
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "incremental_linked_text": 2128,
+  "linked_text_bytes": {
+    "base": 8384,
+    "combined": 10512,
+    "final": 2128
+  },
+  "period_ns": 40000000,
+  "profiles": [
+    {
+      "budget_ns": 1000000,
+      "calibration_bytes": 37,
+      "calibration_calls": 1,
+      "caller_bytes_including_map": 8268,
+      "checksum": 32861,
+      "cold_ns": 2041,
+      "deadline_misses": 0,
+      "heap_bytes": 0,
+      "heap_calls": 0,
+      "map_bytes": 7752,
+      "max_ns": 86375,
+      "n": 4,
+      "p50_ns": 709,
+      "p95_ns": 1709,
+      "p99_ns": 2083,
+      "profile": "ambient",
+      "timed_hot": 2000
+    },
+    {
+      "budget_ns": 1000000,
+      "calibration_bytes": 37,
+      "calibration_calls": 1,
+      "caller_bytes_including_map": 4699408,
+      "checksum": 50622,
+      "cold_ns": 103125,
+      "deadline_misses": 0,
+      "heap_bytes": 0,
+      "heap_calls": 0,
+      "map_bytes": 4694272,
+      "max_ns": 103125,
+      "n": 64,
+      "p50_ns": 40458,
+      "p95_ns": 68167,
+      "p99_ns": 77834,
+      "profile": "ambient",
+      "timed_hot": 2000
+    },
+    {
+      "budget_ns": 1000000,
+      "calibration_bytes": 37,
+      "calibration_calls": 1,
+      "caller_bytes_including_map": 8268,
+      "checksum": 32861,
+      "cold_ns": 1833,
+      "deadline_misses": 0,
+      "heap_bytes": 0,
+      "heap_calls": 0,
+      "map_bytes": 7752,
+      "max_ns": 1833,
+      "n": 4,
+      "p50_ns": 750,
+      "p95_ns": 1084,
+      "p99_ns": 1125,
+      "profile": "competing_two_busy_processes",
+      "timed_hot": 2000
+    },
+    {
+      "budget_ns": 1000000,
+      "calibration_bytes": 37,
+      "calibration_calls": 1,
+      "caller_bytes_including_map": 4699408,
+      "checksum": 50622,
+      "cold_ns": 49833,
+      "deadline_misses": 0,
+      "heap_bytes": 0,
+      "heap_calls": 0,
+      "map_bytes": 4694272,
+      "max_ns": 781459,
+      "n": 64,
+      "p50_ns": 38541,
+      "p95_ns": 74083,
+      "p99_ns": 96417,
+      "profile": "competing_two_busy_processes",
+      "timed_hot": 2000
+    }
+  ],
+  "scope": "route scheduler, reachable intervals, reservation admission and all scalar servos; three route checks per measured tick; excludes IO, offline maps, Python and hardware",
+  "size_of_conflict_entry": 6,
+  "stack_usage_compiler_report": [
+    "native/final_kernel.cpp:11:fb_grant\t0\tstatic",
+    "native/final_kernel.cpp:28:fb_token\t0\tstatic",
+    "native/final_kernel.cpp:38:fb_copy\t0\tstatic",
+    "native/final_kernel.cpp:47:fb_limit\t0\tstatic",
+    "native/final_kernel.cpp:51:fb_speed_step\t0\tstatic",
+    "native/final_kernel.cpp:64:fb_reachable\t0\tstatic",
+    "native/final_kernel.cpp:85:fb_progress_value\t0\tstatic",
+    "native/final_kernel.cpp:101:fb_safe_end\t0\tstatic",
+    "native/final_kernel.cpp:120:fb_authorize\t32\tstatic"
+  ]
+}

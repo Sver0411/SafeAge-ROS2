@@ -1,0 +1,17 @@
+{
+  "scenes": [
+    "crossing",
+    "corridor",
+    "bottleneck"
+  ],
+  "geometry_seed": 41,
+  "checks": {
+    "continuous static cells": 2353,
+    "continuous pair cells": 685357,
+    "arbiter transition prefixes": 73728,
+    "unresolved outage retains occupancy": 3,
+    "live disjoint exit pairs": 6,
+    "production ownership histories": 3
+  },
+  "total": 761450
+}

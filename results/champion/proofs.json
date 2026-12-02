@@ -1,0 +1,12 @@
+{
+  "bidirectional_clock_worlds": 18225,
+  "integer_cell_checks": 37,
+  "epoch_checks": 6,
+  "rational_grid_brake_cases": 252,
+  "infeasible_grid_inputs": 63,
+  "hybrid_abstract_states": 18,
+  "hybrid_abstract_events": 12960,
+  "standalone_edf_job_sets": 5832,
+  "geometry_development_checks": 20,
+  "paid_information_conditions": 144
+}

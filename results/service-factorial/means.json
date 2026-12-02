@@ -1,0 +1,74 @@
+[
+  {
+    "grant": "B",
+    "forecast": 0,
+    "repair": 0,
+    "episodes": 288,
+    "throughput": 18.11242248539236,
+    "safe_completed": 287,
+    "events": 0
+  },
+  {
+    "grant": "B",
+    "forecast": 0,
+    "repair": 1,
+    "episodes": 288,
+    "throughput": 18.04029033935764,
+    "safe_completed": 288,
+    "events": 0
+  },
+  {
+    "grant": "B",
+    "forecast": 1,
+    "repair": 0,
+    "episodes": 288,
+    "throughput": 18.165936715291664,
+    "safe_completed": 288,
+    "events": 0
+  },
+  {
+    "grant": "B",
+    "forecast": 1,
+    "repair": 1,
+    "episodes": 288,
+    "throughput": 18.070177791159722,
+    "safe_completed": 288,
+    "events": 0
+  },
+  {
+    "grant": "D",
+    "forecast": 0,
+    "repair": 0,
+    "episodes": 288,
+    "throughput": 14.675605583125,
+    "safe_completed": 276,
+    "events": 0
+  },
+  {
+    "grant": "D",
+    "forecast": 0,
+    "repair": 1,
+    "episodes": 288,
+    "throughput": 14.993829922114584,
+    "safe_completed": 281,
+    "events": 0
+  },
+  {
+    "grant": "D",
+    "forecast": 1,
+    "repair": 0,
+    "episodes": 288,
+    "throughput": 14.669953318520832,
+    "safe_completed": 273,
+    "events": 0
+  },
+  {
+    "grant": "D",
+    "forecast": 1,
+    "repair": 1,
+    "episodes": 288,
+    "throughput": 14.936717595600694,
+    "safe_completed": 280,
+    "events": 0
+  }
+]

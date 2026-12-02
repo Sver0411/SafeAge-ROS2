@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="960" height="610" preserveAspectRatio="xMinYMin meet" viewBox="0 0 960 610" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Four-robot routes on held-out radio tapes</title>
+	<desc>20 paired fleets per cell. All policy markers include late and stalled fleets in the denominator.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="960" height="610"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-610)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="960" height="610" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="575" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,1150) scale(1,-1)">Four-robot routes on held-out radio tapes</text>
+			<text x="24" y="549" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,1098) scale(1,-1)">20 paired fleets per cell. All policy markers include late and stalled fleets in the denominator.</text>
+			<circle cx="30" cy="521" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<text x="41" y="516" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,1032) scale(1,-1)">SafeAge-Full</text>
+			<rect x="166" y="517" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="181" y="516" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,1032) scale(1,-1)">Locked scene switch</text>
+			<polygon points="379 526, 374 517, 384 517" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<text x="390" y="516" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,1032) scale(1,-1)">Direct FIFO</text>
+			<polygon points="533 521, 538 526, 543 521, 538 516" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="549" y="516" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,1032) scale(1,-1)">Best registered arm or mixture within each held-out cell</text>
+			<text x="24" y="484" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,968) scale(1,-1)">Scene / radio</text>
+			<text x="268" y="484" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,968) scale(1,-1)">Safe fleets by 24 s</text>
+			<text x="540" y="484" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,968) scale(1,-1)">Throughput at SafeAge-Full’s observed risk (agents/min)</text>
+			<path d="M 270,469 L 270,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="266.386" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">0</text>
+			<path d="M 320,469 L 320,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="316.386" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">5</text>
+			<path d="M 370,469 L 370,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="362.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">10</text>
+			<path d="M 420,469 L 420,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="412.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">15</text>
+			<path d="M 470,469 L 470,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="462.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">20</text>
+			<path d="M 544,469 L 544,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="540.386" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">0</text>
+			<path d="M 617,469 L 617,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="613.386" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">5</text>
+			<path d="M 690,469 L 690,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="682.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">10</text>
+			<path d="M 763,469 L 763,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="755.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">15</text>
+			<path d="M 836,469 L 836,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="828.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">20</text>
+			<path d="M 909,469 L 909,60 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="901.772" y="32" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,64) scale(1,-1)">25</text>
+			<text x="24" y="450" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,900) scale(1,-1)">crossing / light</text>
+			<circle cx="470" cy="464" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="860.64271564049" cy="462" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="451" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="856.13478069149" y="451" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 451, 465 442, 475 442" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="860.0053 453, 855.0053 444, 865.0053 444" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="856.0287 441, 861.0287 446, 866.0287 441, 861.0287 436" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="416" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,832) scale(1,-1)">crossing / bursty</text>
+			<circle cx="470" cy="430" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="854.51752796253" cy="428" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="417" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="853.2147508293799" y="417" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 417, 465 408, 475 408" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="853.1828 419, 848.1828 410, 858.1828 410" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="853.0137 407, 858.0137 412, 863.0137 407, 858.0137 402" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="382" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,764) scale(1,-1)">crossing / outage</text>
+			<circle cx="470" cy="396" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="781.42908585059" cy="394" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="383" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="780.15217029458" y="383" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 383, 465 374, 475 374" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="776.3457 385, 771.3457 376, 781.3457 376" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="787.3675 373, 792.3675 378, 797.3675 373, 792.3675 368" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="348" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,696) scale(1,-1)">crossing / shifted</text>
+			<circle cx="470" cy="362" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="854.60929286803" cy="360" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="349" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="851.52108150931" y="349" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 349, 465 340, 475 340" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="852.7523 351, 847.7523 342, 857.7523 342" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="852.1018 339, 857.1018 344, 862.1018 339, 857.1018 334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<path d="M 24,336 L 919,336 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="24" y="314" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,628) scale(1,-1)">corridor / light</text>
+			<circle cx="470" cy="328" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="852.35682976395" cy="326" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="315" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="848.02494369837" y="315" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 315, 465 306, 475 306" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="852.3593 317, 847.3593 308, 857.3593 308" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="847.4727 305, 852.4727 310, 857.4727 305, 852.4727 300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="280" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,560) scale(1,-1)">corridor / bursty</text>
+			<circle cx="470" cy="294" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="852.19537596325" cy="292" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="281" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="845.57148157012" y="281" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 281, 465 272, 475 272" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="851.3132 283, 846.3132 274, 856.3132 274" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="847.2555 271, 852.2555 276, 857.2555 271, 852.2555 266" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="246" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,492) scale(1,-1)">corridor / outage</text>
+			<circle cx="470" cy="260" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="761.60066557252" cy="258" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="247" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="761.19692964545" y="247" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 247, 465 238, 475 238" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="760.3256 249, 755.3256 240, 765.3256 240" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="765.4352 237, 770.4352 242, 775.4352 237, 770.4352 232" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="212" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,424) scale(1,-1)">corridor / shifted</text>
+			<circle cx="470" cy="226" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="850.84265456376" cy="224" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="213" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="846.96984177464" y="213" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 213, 465 204, 475 204" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="850.5993 215, 845.5993 206, 855.5993 206" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="846.6554 203, 851.6554 208, 856.6554 203, 851.6554 198" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<path d="M 24,200 L 919,200 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="24" y="178" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,356) scale(1,-1)">bottleneck / light</text>
+			<circle cx="470" cy="192" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="781.1571765682199" cy="190" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="179" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="788.12972304162" y="179" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 179, 465 170, 475 170" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="780.5277 181, 775.5277 172, 785.5277 172" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="787.1297 169, 792.1297 174, 797.1297 169, 792.1297 164" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="144" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,288) scale(1,-1)">bottleneck / bursty</text>
+			<circle cx="470" cy="158" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="779.10596645604" cy="156" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="145" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="786.56596168039" y="145" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 145, 465 136, 475 136" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="778.2544 147, 773.2544 138, 783.2544 138" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="786.2259 135, 791.2259 140, 796.2259 135, 791.2259 130" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="110" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,220) scale(1,-1)">bottleneck / outage</text>
+			<circle cx="440" cy="124" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="708.1618251549299" cy="122" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="456" y="111" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="711.65388485168" y="111" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 111, 465 102, 475 102" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="712.4618 113, 707.4618 104, 717.4618 104" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="712.1166 101, 717.1166 106, 722.1166 101, 717.1166 96" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+			<text x="24" y="76" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,152) scale(1,-1)">bottleneck / shifted</text>
+			<circle cx="470" cy="90" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<circle cx="769.96359783979" cy="88" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="466" y="77" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="779.63840456475" y="77" width="8.0" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<polygon points="470 77, 465 68, 475 68" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="765.1585 79, 760.1585 70, 770.1585 70" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,25%); fill-rule: evenodd;"/>
+			<polygon points="778.6384 67, 783.6384 72, 788.6384 67, 783.6384 62" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,46%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,155 @@
+{
+  "scope": "Supplemental design sensitivity. Centered Gaussian bundle means preserve the development covariance between rate and completion and between the two switches. Hypothetical events share a cross-arm bundle shock. The power model assumes event/progress independence.",
+  "development_seeds": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    105,
+    109,
+    116
+  ],
+  "contrasts": [
+    "Scene-Switch-Original",
+    "Scene-Switch-Retuned"
+  ],
+  "metrics": [
+    "throughput_agents_min",
+    "safe_completed"
+  ],
+  "development_means": [
+    -0.2150615940208336,
+    0.0,
+    -0.04961783141666676,
+    0.0
+  ],
+  "scenarios": [
+    {
+      "bundles": 144,
+      "scenario": "rare-event",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.0,
+      "conditional_B_event_probability": 0.0,
+      "conditional_comparator_event_probability": 0.01,
+      "draws": 512,
+      "risk_passes": 512,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 144,
+      "scenario": "correlated-near-budget",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.01,
+      "conditional_B_event_probability": 0.03,
+      "conditional_comparator_event_probability": 0.04,
+      "draws": 512,
+      "risk_passes": 2,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 1
+    },
+    {
+      "bundles": 144,
+      "scenario": "large-progress-effect",
+      "assumed_throughput_delta": 4.0,
+      "assumed_completion_delta": 0.1,
+      "assumed_shared_event_probability": 0.005,
+      "conditional_B_event_probability": 0.005,
+      "conditional_comparator_event_probability": 0.045,
+      "draws": 512,
+      "risk_passes": 122,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 512,
+      "scenario": "rare-event",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.0,
+      "conditional_B_event_probability": 0.0,
+      "conditional_comparator_event_probability": 0.01,
+      "draws": 512,
+      "risk_passes": 512,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 512,
+      "scenario": "correlated-near-budget",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.01,
+      "conditional_B_event_probability": 0.03,
+      "conditional_comparator_event_probability": 0.04,
+      "draws": 512,
+      "risk_passes": 10,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 512,
+      "scenario": "large-progress-effect",
+      "assumed_throughput_delta": 4.0,
+      "assumed_completion_delta": 0.1,
+      "assumed_shared_event_probability": 0.005,
+      "conditional_B_event_probability": 0.005,
+      "conditional_comparator_event_probability": 0.045,
+      "draws": 512,
+      "risk_passes": 510,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 2048,
+      "scenario": "rare-event",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.0,
+      "conditional_B_event_probability": 0.0,
+      "conditional_comparator_event_probability": 0.01,
+      "draws": 512,
+      "risk_passes": 512,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 0
+    },
+    {
+      "bundles": 2048,
+      "scenario": "correlated-near-budget",
+      "assumed_throughput_delta": 0.15,
+      "assumed_completion_delta": 0.0,
+      "assumed_shared_event_probability": 0.01,
+      "conditional_B_event_probability": 0.03,
+      "conditional_comparator_event_probability": 0.04,
+      "draws": 512,
+      "risk_passes": 115,
+      "paired_progress_passes": 0,
+      "joint_passes": 0,
+      "near_budget_comparator_excluded": 1
+    },
+    {
+      "bundles": 2048,
+      "scenario": "large-progress-effect",
+      "assumed_throughput_delta": 4.0,
+      "assumed_completion_delta": 0.1,
+      "assumed_shared_event_probability": 0.005,
+      "conditional_B_event_probability": 0.005,
+      "conditional_comparator_event_probability": 0.045,
+      "draws": 512,
+      "risk_passes": 512,
+      "paired_progress_passes": 512,
+      "joint_passes": 512,
+      "near_budget_comparator_excluded": 0
+    }
+  ]
+}

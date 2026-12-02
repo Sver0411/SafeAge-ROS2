@@ -1,0 +1,127 @@
+{
+  "os": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "cpu_model": "Apple M1",
+  "logical_cpus": 8,
+  "capture_utc": "2026-12-02T12:12:39.784678+00:00",
+  "timing_context": "Workspace simulation and replay workers completed before capture. Wall-clock time on an unpinned general-purpose OS; unrelated host activity uncontrolled.",
+  "load_avg_before": [
+    18.9130859375,
+    33.51904296875,
+    27.67041015625
+  ],
+  "load_avg_after": [
+    18.9130859375,
+    33.51904296875,
+    27.67041015625
+  ],
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "build_inputs": {
+    "sources": {
+      "native/safeage.h": "7e9676ad7fe7a1d8a108ef35373d9f91efc1fecccf4f2a4c11eac9464e63d5d6",
+      "native/safeage_core.cpp": "55db6ec80688fcd9974595e1c5255f334a0d7b3f2b3ebb0e7258dd612b57322a",
+      "native/safeage_services.h": "52e018f07a9d613429ed8fe6f74a878cbaa048112ed6f389c62aa8a43048c289",
+      "native/safeage_services.cpp": "a9a5555e954b22633112670282d83b3cdc330dc01c2eb216a5ffa5d734eb0669",
+      "native/build_identity.py": "4bd15f3b62cb8c448277ba6281b80ac6733d57dec808a2c183f5b55ee4885eb2",
+      "scripts/build_native.py": "85c801fed520a07fbac190563bfa70f09ca3f5d7ddfcf3492e5e0d176f25c6ba"
+    },
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fPIC"
+    ],
+    "compiler_command": [
+      "c++"
+    ],
+    "machine": "arm64",
+    "system": "Darwin",
+    "compiler_version": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin"
+  },
+  "compile_flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fPIC"
+  ],
+  "seed": 7291406,
+  "text_bytes": 8384,
+  "linked_library_bytes": 34184,
+  "linked_library_sha256": "ee8981cefeb23c2f0bdd92c55163db47b700253b4258354bb820d6845d353391",
+  "linked_library_sections": "Segment __TEXT: 16384\n\tSection __text: 8384\n\tSection __stubs: 24\n\tSection __const: 32\n\ttotal 8440\nSegment __DATA_CONST: 16384\n\tSection __got: 24\n\ttotal 24\nSegment __LINKEDIT: 16384\ntotal 49152\n",
+  "undefined_kernel_object_symbols": [
+    "",
+    "build/native/safeage.o:",
+    "___stack_chk_fail",
+    "___stack_chk_guard",
+    "_hypot",
+    "",
+    "build/native/safeage_services.o:",
+    "___stack_chk_fail",
+    "___stack_chk_guard",
+    "_hypot",
+    "_sa_schedule"
+  ],
+  "compiler_stack_usage": [
+    "native/safeage_core.cpp:161:sa_workspace_bytes\t0\tstatic",
+    "native/safeage_core.cpp:163:sa_filter\t2560\tstatic",
+    "native/safeage_core.cpp:52:_ZN12_GLOBAL__N_17prepareERK8sa_stateS2_ddd7sa_vec2RK9sa_configdR7sa_workRNS_4AgesE\t176\tstatic",
+    "native/safeage_core.cpp:187:_ZZ9sa_filterENK3$_0clE7sa_vec2S0_d\t48\tstatic",
+    "native/safeage_core.cpp:114:_ZN12_GLOBAL__N_114geometric_rowsERK7sa_workPS1_RKNS_7SupportES6_7sa_vec2S7_dRNS_7MarginsE\t16\tstatic",
+    "native/safeage_core.cpp:224:sa_schedule\t560\tstatic",
+    "native/safeage_core.cpp:249:sa_encode\t0\tstatic",
+    "native/safeage_core.cpp:263:sa_decode\t96\tstatic",
+    "native/safeage_core.cpp:151:_ZN12_GLOBAL__N_110get_doubleEPKhb\t0\tstatic",
+    "native/safeage_services.cpp:22:sa_calibration_init\t0\tstatic",
+    "native/safeage_services.cpp:36:sa_calibration_step\t0\tstatic",
+    "native/safeage_services.cpp:60:sa_priority\t2416\tstatic"
+  ],
+  "heap_probe": "dyld interpose",
+  "positive_control": "allocator positive control: 1 calls, 37 bytes",
+  "measured_heap_scope": "single native thread; one first call plus all timed calls per N",
+  "timed_work": "0.5 s projected slack to walls, four obstacles and all pairs; age-envelope finite differences and top-1 grant; one encode and decode on ACK; ACK EWMA; per-agent conformal resolve/issue and guard; exact four-vertex all-pair/obstacle/wall filter. Python and network I/O excluded",
+  "filter_parity": {
+    "cases": 250,
+    "classifications": {
+      "nominal": 16,
+      "partial": 50,
+      "backup": 184
+    },
+    "independent_ordered_python_bit_exact_bytes": 23488,
+    "switch_cases": 93,
+    "partial_blend_cases_with_clock_switch": 17,
+    "endpoint_switches": 197,
+    "norm_primitive": "both implementations call system libm hypot",
+    "cpp_ctypes_bit_identical_bytes": 26124,
+    "independent_python_max_abs_error": 8.415490526658687e-14,
+    "continuous_path_sample_checks": 2178
+  },
+  "independent_control_bit_exact": {
+    "cases": 768,
+    "classifications": {
+      "nominal": 131,
+      "partial": 44,
+      "backup": 593
+    },
+    "output_bytes": 43008,
+    "sha256": "a41dac6638ce24c7968812c9774d4ecd612914618d7d56a5798d670b25180875",
+    "checks": "independent Python direct geometry vs native controls, blend and slack"
+  },
+  "services_parity": {
+    "calibration_ticks": 4800,
+    "calibration_misses": 272,
+    "calibration_level_bit_exact": true,
+    "geometric_top_k_fixtures": 100
+  },
+  "independent_wire_bit_exact_cases": 512
+}

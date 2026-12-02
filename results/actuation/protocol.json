@@ -1,0 +1,29 @@
+{
+  "route_corner_paths": 1,
+  "speed_cap_cases": 1,
+  "two_robot_paths": 1536,
+  "hot_ticks": 2048,
+  "issued_motion": 1985,
+  "hot_cpp_new_calls": 0,
+  "allocation_positive_control": 1,
+  "controller_64_bytes": 34960,
+  "watchdog_bytes": 304,
+  "unix_process_fail_stop": {
+    "actuator_processes": 4,
+    "gateway_sigkill": true,
+    "independent_stops": 4
+  },
+  "clock_oracle_cases": 2700,
+  "invalid_clock_cases": 4,
+  "wire_frames": 384,
+  "mixed_disk_cases": 1200,
+  "margin_sign_cases": 3600,
+  "clock_offsets_s": [
+    -30,
+    0,
+    30
+  ],
+  "review_mixed_crossing_s": 0.4472135954999579,
+  "review_mixed_grant": false,
+  "primary_route_transaction_reproduced": true
+}

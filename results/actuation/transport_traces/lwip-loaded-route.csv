@@ -1,0 +1,2 @@
+robot,seq,endpoint_mm,progress_at_stop_mm,gen_ns,accept_ns,first_drive_ns,valid_until_ns,brake_ns,stopped_ns
+0,2,703,681.359,48393619,48405536,48457327,848393619,852616661,1505977411

@@ -1,0 +1,2 @@
+cut_slot,restart_slot,recovered_slot,isolated_robot,mixed_stop,occupied_restart,stale_fenced,installs,loss_ns,scored_to_ns
+59,98,144,3,1,1,1,76,5100249436950291,5100251003795458

@@ -1,0 +1,17 @@
+{
+  "revision": "0995184",
+  "upstream": {
+    "reservation.py": {
+      "path": "finalist/reservation.py",
+      "sha256": "6456f076e187366e801e507fff9b63bacad0f8e2847bca718828dd6d3fd5edc7"
+    },
+    "progress_policy.py": {
+      "path": "finalist/progress_policy.py",
+      "sha256": "215ef8582b70223b92b060a062daf9d6cb49161443f049526ef93373678989e2"
+    },
+    "model.json": {
+      "path": "results/finalist/model.json",
+      "sha256": "986437aff31652cf8f8720d10d04c35f25357376a769b13bb221d4eee44c73d5"
+    }
+  }
+}

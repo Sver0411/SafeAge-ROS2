@@ -1,0 +1,6 @@
+{
+  "fixtures": 45,
+  "squared_enclosure_width_max_m2": 1e-25,
+  "distance_comparison_allowance_m": 1e-15,
+  "scope": "Exact-rational Bernstein subdivision on selected near-tangent pair paths"
+}

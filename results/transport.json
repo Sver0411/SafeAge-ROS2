@@ -1,0 +1,6 @@
+{
+  "robots": 4,
+  "host_ipv4_udp": "permission_denied",
+  "lwip_ipv4_udp": "passed",
+  "unix_datagram": "passed"
+}

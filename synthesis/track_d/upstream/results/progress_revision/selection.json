@@ -1,0 +1,229 @@
+{
+  "heldout": [
+    9201,
+    9202,
+    9203,
+    9204,
+    9205,
+    9206,
+    9207,
+    9208,
+    9209,
+    9210,
+    9211,
+    9212,
+    9213,
+    9214,
+    9215,
+    9216,
+    9217,
+    9218,
+    9219,
+    9220,
+    9221,
+    9222,
+    9223,
+    9224,
+    9225,
+    9226,
+    9227,
+    9228,
+    9229,
+    9230,
+    9231,
+    9232,
+    9233,
+    9234,
+    9235,
+    9236,
+    9237,
+    9238,
+    9239,
+    9240,
+    9241,
+    9242,
+    9243,
+    9244,
+    9245,
+    9246,
+    9247,
+    9248,
+    9249,
+    9250,
+    9251,
+    9252,
+    9253,
+    9254,
+    9255,
+    9256,
+    9257,
+    9258,
+    9259,
+    9260,
+    9261,
+    9262,
+    9263,
+    9264,
+    9265,
+    9266,
+    9267,
+    9268,
+    9269,
+    9270,
+    9271,
+    9272
+  ],
+  "plan": {
+    "common25": {
+      "bottleneck": false,
+      "corridor": false,
+      "crossing": true
+    },
+    "stress20": {
+      "bottleneck": true,
+      "corridor": false,
+      "crossing": true
+    },
+    "tail25": {
+      "bottleneck": false,
+      "corridor": false,
+      "crossing": false
+    }
+  },
+  "regimes": {
+    "common25": "bursty",
+    "stress20": "pareto-fades",
+    "tail25": "pareto-shift"
+  },
+  "scope": "Second design after main study. All new arms share the same validated per-course reservation flag. Queue-free drops Q only; V does not affect its argmax.",
+  "scores": {
+    "common25": {
+      "empirical": [
+        32,
+        ""
+      ],
+      "fifo": [
+        4,
+        ""
+      ],
+      "fixed": [
+        4,
+        ""
+      ],
+      "fixed0": [
+        4,
+        ""
+      ],
+      "fixed320": [
+        4,
+        ""
+      ],
+      "rank": [
+        32,
+        ""
+      ],
+      "robust": [
+        32,
+        ""
+      ],
+      "score": [
+        4,
+        ""
+      ],
+      "switch": [
+        32,
+        "robust"
+      ]
+    },
+    "stress20": {
+      "empirical": [
+        32,
+        ""
+      ],
+      "fifo": [
+        4,
+        ""
+      ],
+      "fixed": [
+        32,
+        ""
+      ],
+      "fixed0": [
+        32,
+        ""
+      ],
+      "fixed320": [
+        32,
+        ""
+      ],
+      "rank": [
+        32,
+        ""
+      ],
+      "robust": [
+        4,
+        ""
+      ],
+      "score": [
+        4,
+        ""
+      ],
+      "switch": [
+        32,
+        "empirical"
+      ]
+    },
+    "tail25": {
+      "empirical": [
+        4,
+        ""
+      ],
+      "fifo": [
+        4,
+        ""
+      ],
+      "fixed": [
+        4,
+        ""
+      ],
+      "fixed0": [
+        4,
+        ""
+      ],
+      "fixed320": [
+        4,
+        ""
+      ],
+      "rank": [
+        4,
+        ""
+      ],
+      "robust": [
+        4,
+        ""
+      ],
+      "score": [
+        4,
+        ""
+      ],
+      "switch": [
+        4,
+        "fixed"
+      ]
+    }
+  },
+  "training_seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112
+  ]
+}

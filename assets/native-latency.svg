@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="960" height="457" preserveAspectRatio="xMinYMin meet" viewBox="0 0 960 457" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Commissioned route latency on the 64-robot host fixture</title>
+	<desc>160 slots per load profile. Preallocated host loop and drive model. Circle = p99, square = maximum.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="960" height="457"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-457)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="960" height="457" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="422" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,844) scale(1,-1)">Commissioned route latency on the 64-robot host fixture</text>
+			<text x="24" y="396" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,792) scale(1,-1)">160 slots per load profile. Preallocated host loop and drive model. Circle = p99, square = maximum.</text>
+			<path d="M 238,334 L 238,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="219.652" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">0.0001</text>
+			<path d="M 335,334 L 335,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="319.988" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">0.001</text>
+			<path d="M 432,334 L 432,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="420.324" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">0.01</text>
+			<path d="M 529,334 L 529,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="520.66" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">0.1</text>
+			<path d="M 626,334 L 626,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="622.664" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">1</text>
+			<path d="M 723,334 L 723,80 Z" style="stroke: rgb(80%,85%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="716.328" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">10</text>
+			<path d="M 781.399819,334 L 781.399819,80 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="774.7278191588123" y="54" style="font-family: Helvetica; font-size: 12px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,108) scale(1,-1)">40</text>
+			<text x="749.6083191588123" y="349" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,698) scale(1,-1)">40 ms slot</text>
+			<text x="26" y="310" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,620) scale(1,-1)">Scheduled wake</text>
+			<path d="M 694.179279,322 L 694.186926,322 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="694.1792786931787" cy="322" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="691.1869264300215" y="319" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 734.111739,308 L 735.031026,308 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="734.1117388274763" cy="308" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="732.0310263326201" y="305" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="268" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,536) scale(1,-1)">Poll / codec</text>
+			<path d="M 441.682415,280 L 461.288283,280 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="441.68241483267735" cy="280" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="458.2882826061348" y="277" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 471.640396,266 L 475.437472,266 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="471.64039578418965" cy="266" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="472.437471542266" y="263" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="226" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,452) scale(1,-1)">Report / actuator</text>
+			<path d="M 483.398292,238 L 502.486216,238 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="483.39829247659884" cy="238" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="499.4862158644662" y="235" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 447.652696,224 L 512.311827,224 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="447.6526962167926" cy="224" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="509.3118272856542" y="221" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="184" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,368) scale(1,-1)">Gateway decision</text>
+			<path d="M 463.588953,196 L 468.143894,196 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="463.5889530507592" cy="196" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="465.1438942193589" y="193" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 432.176561,182 L 437.275171,182 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="432.17656105271783" cy="182" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="434.2751712056313" y="179" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="142" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,284) scale(1,-1)">Command / commit</text>
+			<path d="M 494.613584,154 L 495.517661,154 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="494.61358415452634" cy="154" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="492.51766082361354" y="151" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 708.458432,140 L 720.496539,140 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="708.4584319940113" cy="140" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="717.4965393036937" y="137" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="100" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,200) scale(1,-1)">Full callback chain</text>
+			<path d="M 694.740522,112 L 694.760086,112 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="694.7405219932493" cy="112" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="691.7600858122419" y="109" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<path d="M 734.279941,98 L 735.299289,98 Z" style="stroke: rgb(67%,28%,12%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 4, 2;"/>
+			<circle cx="734.2799406590584" cy="98" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<rect x="732.2992890014656" y="95" width="6.0" height="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<text x="26" y="22" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,44) scale(1,-1)">Upper row: idle · Lower dashed row: loaded</text>
+			<text x="561.817" y="22" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,44) scale(1,-1)">Latency (ms, logarithmic)</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="960" height="356" preserveAspectRatio="xMinYMin meet" viewBox="0 0 960 356" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Compound occupancy and independent braking</title>
+	<desc>Schematic arclength view. A third entrant remains upstream of the occupied downstream exit.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="960" height="356"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-356)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="960" height="356" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="321" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,642) scale(1,-1)">Compound occupancy and independent braking</text>
+			<text x="24" y="295" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,40%,46%); stroke:none;" transform="translate(0,590) scale(1,-1)">Schematic arclength view. A third entrant remains upstream of the occupied downstream exit.</text>
+			<text x="24" y="248" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,496) scale(1,-1)">Concurrent owner A</text>
+			<path d="M 216,253 L 917,253 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="24" y="175" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,350) scale(1,-1)">Concurrent owner B</text>
+			<path d="M 216,180 L 917,180 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="24" y="92" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,184) scale(1,-1)">Waiting entrant</text>
+			<path d="M 216,97 L 917,97 Z" style="stroke: rgb(32%,40%,46%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="352" y="239" width="418" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,95%); fill-rule: evenodd;"/>
+			<path d="M 537,253 L 609,253 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 609,253 L 680,253 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 5; stroke-dasharray: 6, 4;"/>
+			<circle cx="537" cy="253" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="676" y="249" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<path d="M 770,271 L 770,235 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="352" y="166" width="418" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,95%); fill-rule: evenodd;"/>
+			<path d="M 537,180 L 609,180 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 609,180 L 680,180 Z" style="stroke: rgb(0%,41%,45%); stroke-linecap: butt; stroke-width: 5; stroke-dasharray: 6, 4;"/>
+			<circle cx="537" cy="180" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,41%,45%); fill-rule: evenodd;"/>
+			<rect x="676" y="176" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,28%,12%); fill-rule: evenodd;"/>
+			<path d="M 770,198 L 770,162 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="351" y="272" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,544) scale(1,-1)">Checked approach + throat</text>
+			<text x="704" y="272" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,544) scale(1,-1)">Protected exit</text>
+			<text x="533" y="214" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,428) scale(1,-1)">Retained hold</text>
+			<text x="653" y="214" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,428) scale(1,-1)">Brake suffix</text>
+			<path d="M 527,97 L 527,116 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 527,116 L 747,160 Z" style="stroke: rgb(7%,18%,25%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 5, 3;"/>
+			<text x="546" y="72" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,144) scale(1,-1)">Blocked until two fresh downstream confirmations</text>
+			<text x="26" y="30" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,18%,25%); stroke:none;" transform="translate(0,60) scale(1,-1)">A released token leaves the current and reachable parked footprint in the map.</text>
+		</g>
+	</g>
+</svg>
