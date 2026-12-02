@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "results/SHA256SUMS"
 TREES = ("assets", "docs", "experiments", "native", "results", "ros2_bridge", "scripts", "synthesis")
-TOP_LEVEL = (".gitignore", "LICENSE", "README.md")
+TOP_LEVEL = (".gitignore", "LICENSE", "README.md", "README.zh-CN.md")
 
 
 def inventory():
